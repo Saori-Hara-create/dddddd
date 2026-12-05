@@ -9,3 +9,7 @@
 | Krita và Shotcut | Đã kiểm tra nguồn chính thức; đây là lựa chọn biên tập thủ công, chưa chạy thử hai ứng dụng này. | Có thể nhập PNG/WAV để sửa màu, nhịp cắt và thay giọng. [Krita](https://krita.org/en/) · [Shotcut](https://shotcut.org/) |
 
 Chi phí bổ sung 0 VNĐ. Các phụ thuộc dùng để dựng nằm trong thư mục tạm; ảnh, asset, âm thanh và video nằm trong dự án. Lời thoại, cảnh, âm báo và tranh bãi biển do dự án sáng tác. Chưa xây pipeline tự động hóa cho các tập tương lai.
+
+## Phase 2.2 · 05/12/2026
+
+Remotion 4.0.548 và React 19.2.0 cài cục bộ cho [POC riêng](../experiments/remotion-poc/README.md), có lockfile. Chrome sẵn có, render sandbox bật. Python + Pillow + FFmpeg tiếp tục dựng prototype. Last30days 4.9.0 và yt-dlp 2026.11.23 chỉ chạy trong thư mục tạm để thử tìm kiếm ẩn danh. [Quyết định và số đo](../research/skills/TOOL_INTEGRATION_DECISION.md).

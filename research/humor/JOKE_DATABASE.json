@@ -1,0 +1,1869 @@
+{
+  "schema_version": "1.0",
+  "observed_on": "2026-12-05",
+  "scope": "Dữ liệu tham khảo. Chỉ ý tưởng và kịch bản do dự án tự viết mới được xem xét đưa vào sản xuất sau phê duyệt.",
+  "records": [
+    {
+      "id": "R01",
+      "label": "Repair - Stella's Materialism¹²",
+      "author": "Studio Wrong",
+      "source_url": "https://www.youtube.com/shorts/Y1Mss9fQQPQ",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-13",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 1629064,
+        "duration_seconds": 17
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Absurd Humor",
+        "Visual Gags"
+      ],
+      "mechanisms": [
+        "incongruity"
+      ],
+      "context": "Vật hỏng cần sửa",
+      "setup": "Vật hỏng cần sửa. Chữ “repair” đặt một nhiệm vụ bình thường trong thế giới phi lý.",
+      "punchline_mechanism": "incongruity. Giả thuyết biên tập từ tiền đề: Chữ “repair” đặt một nhiệm vụ bình thường trong thế giới phi lý.",
+      "why_funny": "Vật quen cho phép nhận ra ngay khi luật lệch.",
+      "cultural_knowledge": "Biết mục đích món đồ",
+      "shorts_adaptation": "Một đồ vật trước/sau bằng giấy",
+      "zero_budget": "Khả thi với thiết bị hiện có. Một đồ vật trước/sau bằng giấy",
+      "related_original_ids": [
+        "N-A1",
+        "N-A3"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R02",
+      "label": "Wombat poop is cube-shaped. They can leave up to 100 cubes a day around their territory to mark it",
+      "author": "Natural Habitat Shorts",
+      "source_url": "https://www.youtube.com/shorts/axCjJzPt2AA",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-17",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 3833100,
+        "duration_seconds": 22
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Absurd Humor",
+        "Visual Gags"
+      ],
+      "mechanisms": [
+        "incongruity",
+        "visual contradiction"
+      ],
+      "context": "Hoạt hình về lãnh thổ của wombat",
+      "setup": "Hoạt hình về lãnh thổ của wombat. Tập tính thật có kết quả hình học khó tin.",
+      "punchline_mechanism": "incongruity + visual contradiction. Giả thuyết biên tập từ tiền đề: Tập tính thật có kết quả hình học khó tin.",
+      "why_funny": "Hình khối trông như sản phẩm công nghiệp dù đến từ sinh vật.",
+      "cultural_knowledge": "Tập tính được giải ngay trong tựa",
+      "shorts_adaptation": "Thử hai hình khối tự vẽ, tránh mô phỏng cảnh gốc",
+      "zero_budget": "Khả thi với thiết bị hiện có. Thử hai hình khối tự vẽ, tránh mô phỏng cảnh gốc",
+      "related_original_ids": [
+        "N-A2",
+        "N-A5",
+        "N-F4"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R03",
+      "label": "THE ARCADE MACHINE WON",
+      "author": "SURREAL BITS",
+      "source_url": "https://www.youtube.com/shorts/vaLOSdOXeYU",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-25",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 0,
+        "duration_seconds": 10
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Absurd Humor",
+        "Irony"
+      ],
+      "mechanisms": [
+        "reversal"
+      ],
+      "context": "Máy arcade và người chơi",
+      "setup": "Máy arcade và người chơi. Tên tập trao chiến thắng cho chiếc máy.",
+      "punchline_mechanism": "reversal. Giả thuyết biên tập từ tiền đề: Tên tập trao chiến thắng cho chiếc máy.",
+      "why_funny": "Người chấm điểm bỗng thành người dự thi.",
+      "cultural_knowledge": "Biết máy arcade",
+      "shorts_adaptation": "Hai đèn biểu thị vai đổi chủ",
+      "zero_budget": "Khả thi với thiết bị hiện có. Hai đèn biểu thị vai đổi chủ",
+      "related_original_ids": [
+        "N-A3",
+        "N-D2"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R04",
+      "label": "Black Friday Ninja",
+      "author": "The Land Of Boggs",
+      "source_url": "https://www.youtube.com/shorts/qpT3AzjugVg",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-27",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 1402281,
+        "duration_seconds": 23
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Situational Comedy",
+        "Visual Gags"
+      ],
+      "mechanisms": [
+        "exaggeration"
+      ],
+      "context": "Mua sắm Black Friday",
+      "setup": "Mua sắm Black Friday. Đối xử một việc mua hàng như nhiệm vụ ninja.",
+      "punchline_mechanism": "exaggeration. Giả thuyết biên tập từ tiền đề: Đối xử một việc mua hàng như nhiệm vụ ninja.",
+      "why_funny": "Mức độ nghiêm túc quá lớn cho một món hàng.",
+      "cultural_knowledge": "Black Friday, ninja",
+      "shorts_adaptation": "Đôi tay chuẩn bị quá mức cho việc nhỏ",
+      "zero_budget": "Khả thi với thiết bị hiện có. Đôi tay chuẩn bị quá mức cho việc nhỏ",
+      "related_original_ids": [
+        "N-E4",
+        "N-A5"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Theo mùa, có thể trở lại hằng năm.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R05",
+      "label": "Masterchef: Minion edition",
+      "author": "Dolan Darker",
+      "source_url": "https://www.youtube.com/shorts/U4zw6bXqAis",
+      "platform": "YouTube Shorts",
+      "publication_date": "2015-07-21",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 34637,
+        "duration_seconds": 20
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Meme Humor",
+        "Satire"
+      ],
+      "mechanisms": [
+        "incongruity"
+      ],
+      "context": "Thi nấu ăn ghép nhân vật hoạt hình",
+      "setup": "Thi nấu ăn ghép nhân vật hoạt hình. Hai hệ hình giải trí đặt chung một khung.",
+      "punchline_mechanism": "incongruity. Giả thuyết biên tập từ tiền đề: Hai hệ hình giải trí đặt chung một khung.",
+      "why_funny": "Người biết cả hai tự lấp phần giải thích.",
+      "cultural_knowledge": "MasterChef và Minions",
+      "shorts_adaptation": "Thay toàn bộ IP bằng hai nghề tự nghĩ",
+      "zero_budget": "Khả thi với thiết bị hiện có. Thay toàn bộ IP bằng hai nghề tự nghĩ",
+      "related_original_ids": [
+        "N-B2",
+        "N-B4"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Vài tuần quanh IP; luật chơi dùng được lâu hơn.",
+      "copyright_risk": "Cao nếu lấy nhân vật, âm thanh hoặc footage thương hiệu.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Trung bình: cần thay IP",
+      "use": "research_only",
+      "window": "historical",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R06",
+      "label": "Reverse Scare 👻",
+      "author": "Outcast Studios",
+      "source_url": "https://www.youtube.com/shorts/pI5ANEbIfrk",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-09-04",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 46835,
+        "duration_seconds": 10
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Horror Comedy",
+        "Unexpected Plot Twists"
+      ],
+      "mechanisms": [
+        "reversal",
+        "timing"
+      ],
+      "context": "Kẻ đi dọa và đối tượng bị dọa",
+      "setup": "Kẻ đi dọa và đối tượng bị dọa. Tựa hé việc vai sợ hãi đổi chỗ.",
+      "punchline_mechanism": "reversal + timing. Giả thuyết biên tập từ tiền đề: Tựa hé việc vai sợ hãi đổi chỗ.",
+      "why_funny": "Cùng một biểu cảm nay thuộc về phía bất ngờ.",
+      "cultural_knowledge": "Quy ước hù dọa",
+      "shorts_adaptation": "Bóng và một cử động lùi",
+      "zero_budget": "Khả thi với thiết bị hiện có. Bóng và một cử động lùi",
+      "related_original_ids": [
+        "N-C1",
+        "N-C2",
+        "N-F1"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Có điều kiện: hư cấu nhẹ, tránh hình gây sốc.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "historical",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R07",
+      "label": "Jeff The Killer Kisses Slenderman",
+      "author": "MeatCanyon",
+      "source_url": "https://www.youtube.com/shorts/LSFm5EB7gjk",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-09-03",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 399821,
+        "duration_seconds": 34
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Horror Comedy",
+        "Dark Humor"
+      ],
+      "mechanisms": [
+        "expectation violation"
+      ],
+      "context": "Hai hình tượng creepypasta đối diện",
+      "setup": "Hai hình tượng creepypasta đối diện. Tựa đặt sự thân mật chỗ người xem chờ nguy hiểm.",
+      "punchline_mechanism": "expectation violation. Giả thuyết biên tập từ tiền đề: Tựa đặt sự thân mật chỗ người xem chờ nguy hiểm.",
+      "why_funny": "Thay đổi động cơ giữ nguyên vẻ đáng sợ.",
+      "cultural_knowledge": "Biết creepypasta giúp đọc nhanh",
+      "shorts_adaptation": "Hai đạo cụ tự tạo; bỏ quái vật thương hiệu",
+      "zero_budget": "Khả thi với thiết bị hiện có. Hai đạo cụ tự tạo; bỏ quái vật thương hiệu",
+      "related_original_ids": [
+        "N-C2",
+        "N-C3"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Cao nếu lấy nhân vật, âm thanh hoặc footage thương hiệu.",
+      "advertiser_suitability": "Có điều kiện: hư cấu nhẹ, tránh hình gây sốc.",
+      "fit": "Trung bình: cần thay IP",
+      "use": "research_only",
+      "window": "historical",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R08",
+      "label": "getting haunted by very hungry very LOUD ghosts 👻🔊😔",
+      "author": "Berd",
+      "source_url": "https://www.youtube.com/shorts/7cg7sw8rJOg",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-09-13",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 26149,
+        "duration_seconds": 40
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Horror Comedy",
+        "Relatable Humor"
+      ],
+      "mechanisms": [
+        "incongruity",
+        "exaggeration"
+      ],
+      "context": "Bị ma quấy rầy",
+      "setup": "Bị ma quấy rầy. Nỗi kinh hoàng nhường chỗ cho tiếng ồn và cơn đói.",
+      "punchline_mechanism": "incongruity + exaggeration. Giả thuyết biên tập từ tiền đề: Nỗi kinh hoàng nhường chỗ cho tiếng ồn và cơn đói.",
+      "why_funny": "Người xem hiểu cảm giác bị phá giấc dù không tin ma.",
+      "cultural_knowledge": "Ma ám và hàng xóm ồn",
+      "shorts_adaptation": "Tự thu tiếng vật dụng ngoài khung",
+      "zero_budget": "Khả thi với thiết bị hiện có. Tự thu tiếng vật dụng ngoài khung",
+      "related_original_ids": [
+        "N-C4",
+        "N-C5"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Có điều kiện: hư cấu nhẹ, tránh hình gây sốc.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "31–90d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R09",
+      "label": "Wiggling while looting",
+      "author": "Viva La Dirt League",
+      "source_url": "https://www.youtube.com/shorts/9qFAFj4AY6k",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-12-03",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 18813,
+        "duration_seconds": 29
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Gaming Humor",
+        "Visual Gags"
+      ],
+      "mechanisms": [
+        "incongruity",
+        "relatability"
+      ],
+      "context": "Nhân vật lắc lư lúc nhặt đồ",
+      "setup": "Nhân vật lắc lư lúc nhặt đồ. Thói quen có ích trong game trông kỳ quặc khi diễn thật.",
+      "punchline_mechanism": "incongruity + relatability. Giả thuyết biên tập từ tiền đề: Thói quen có ích trong game trông kỳ quặc khi diễn thật.",
+      "why_funny": "Một cử động quen được nhìn từ người ngoài.",
+      "cultural_knowledge": "Game có loot và nguy cơ bị đánh",
+      "shorts_adaptation": "Chỉ quay bàn tay né rủi ro tưởng tượng",
+      "zero_budget": "Khả thi với thiết bị hiện có. Chỉ quay bàn tay né rủi ro tưởng tượng",
+      "related_original_ids": [
+        "N-D1",
+        "N-D3"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R10",
+      "label": "When Your Insane Lore Took 4 Years...",
+      "author": "CircleToonsHD",
+      "source_url": "https://www.youtube.com/shorts/bP0-DGVFwYQ",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-07",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 601039,
+        "duration_seconds": 36
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Gaming Humor",
+        "Irony"
+      ],
+      "mechanisms": [
+        "exaggeration"
+      ],
+      "context": "Bốn năm làm lore",
+      "setup": "Bốn năm làm lore. Tựa nhấn chênh lệch giữa công sức và phần thưởng kỳ vọng.",
+      "punchline_mechanism": "exaggeration. Giả thuyết biên tập từ tiền đề: Tựa nhấn chênh lệch giữa công sức và phần thưởng kỳ vọng.",
+      "why_funny": "Người làm việc sáng tạo dễ nhận ra công sức vô hình.",
+      "cultural_knowledge": "Lore là lịch sử thế giới game",
+      "shorts_adaptation": "Một thanh tiến độ và hành động bỏ qua",
+      "zero_budget": "Khả thi với thiết bị hiện có. Một thanh tiến độ và hành động bỏ qua",
+      "related_original_ids": [
+        "N-D4",
+        "N-B4"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Vài tuần quanh IP; luật chơi dùng được lâu hơn.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R11",
+      "label": "What Happens When Mario Dies?",
+      "author": "Dorkly",
+      "source_url": "https://www.youtube.com/shorts/B5tLlbDcFVo",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-27",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 1335314,
+        "duration_seconds": 118
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Gaming Humor",
+        "Absurd Humor"
+      ],
+      "mechanisms": [
+        "literal interpretation"
+      ],
+      "context": "Game over của một nhân vật quen",
+      "setup": "Game over của một nhân vật quen. Đặt câu hỏi đời thực vào trạng thái chết/hồi sinh của game.",
+      "punchline_mechanism": "literal interpretation. Giả thuyết biên tập từ tiền đề: Đặt câu hỏi đời thực vào trạng thái chết/hồi sinh của game.",
+      "why_funny": "Khoảng trống giữa hai mạng sống thành một câu chuyện.",
+      "cultural_knowledge": "Cơ chế respawn và Mario",
+      "shorts_adaptation": "Vẽ quy tắc riêng, bỏ game gốc; bản nguồn dài 118 s",
+      "zero_budget": "Khả thi với thiết bị hiện có. Vẽ quy tắc riêng, bỏ game gốc; bản nguồn dài 118 s",
+      "related_original_ids": [
+        "N-D2",
+        "N-D5"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Vài tuần quanh IP; luật chơi dùng được lâu hơn.",
+      "copyright_risk": "Cao nếu lấy nhân vật, âm thanh hoặc footage thương hiệu.",
+      "advertiser_suitability": "Có điều kiện: hư cấu nhẹ, tránh hình gây sốc.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R12",
+      "label": "I HATE THAT NOISE |",
+      "author": "CarbotAnimations",
+      "source_url": "https://www.youtube.com/shorts/YjZGOdo7ozE",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-28",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 109267,
+        "duration_seconds": 19
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Gaming Humor",
+        "Relatable Humor"
+      ],
+      "mechanisms": [
+        "timing",
+        "relatability"
+      ],
+      "context": "Một âm trong Zelda gây bực",
+      "setup": "Một âm trong Zelda gây bực. Tựa đặt phản ứng lên tiếng động vốn rất nhỏ.",
+      "punchline_mechanism": "timing + relatability. Giả thuyết biên tập từ tiền đề: Tựa đặt phản ứng lên tiếng động vốn rất nhỏ.",
+      "why_funny": "Đã từng nghe thì chỉ cần một tín hiệu là đủ.",
+      "cultural_knowledge": "Zelda, hiệu ứng báo game",
+      "shorts_adaptation": "Tạo tiếng bíp và ghép phản ứng nhìn được",
+      "zero_budget": "Khả thi với thiết bị hiện có. Tạo tiếng bíp và ghép phản ứng nhìn được",
+      "related_original_ids": [
+        "N-D5",
+        "N-E5"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Vài tuần quanh IP; luật chơi dùng được lâu hơn.",
+      "copyright_risk": "Cao nếu lấy nhân vật, âm thanh hoặc footage thương hiệu.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Trung bình: cần thay IP",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R13",
+      "label": "When your friend is a perfectionist in Minecraft",
+      "author": "Greg Renko",
+      "source_url": "https://www.youtube.com/shorts/g0uN76dG9b4",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-23",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 974278,
+        "duration_seconds": 55
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Gaming Humor",
+        "Situational Comedy"
+      ],
+      "mechanisms": [
+        "escalation",
+        "relatability"
+      ],
+      "context": "Chơi cùng người cầu toàn",
+      "setup": "Chơi cùng người cầu toàn. Một thói quen đồng đội có thể lấn át mục tiêu chung.",
+      "punchline_mechanism": "escalation + relatability. Giả thuyết biên tập từ tiền đề: Một thói quen đồng đội có thể lấn át mục tiêu chung.",
+      "why_funny": "Chăm chút quá mức làm đội khác nhịp.",
+      "cultural_knowledge": "Minecraft hoặc chơi nhóm",
+      "shorts_adaptation": "Lặp đối tượng lệch một ô rồi tăng cái giá",
+      "zero_budget": "Khả thi với thiết bị hiện có. Lặp đối tượng lệch một ô rồi tăng cái giá",
+      "related_original_ids": [
+        "N-D3",
+        "N-E2"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Vài tuần quanh IP; luật chơi dùng được lâu hơn.",
+      "copyright_risk": "Cao nếu lấy nhân vật, âm thanh hoặc footage thương hiệu.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Trung bình: cần thay IP",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R14",
+      "label": "The nonchalant friend.",
+      "author": "Glopsicle",
+      "source_url": "https://www.youtube.com/shorts/rBttX9PrOR4",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-08",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 6357295,
+        "duration_seconds": 63
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Deadpan Humor",
+        "Relatable Humor"
+      ],
+      "mechanisms": [
+        "deadpan delivery",
+        "relatability"
+      ],
+      "context": "Người bạn luôn thản nhiên",
+      "setup": "Người bạn luôn thản nhiên. Phản ứng quá ít so với tình huống là giả thuyết từ tựa.",
+      "punchline_mechanism": "deadpan delivery + relatability. Giả thuyết biên tập từ tiền đề: Phản ứng quá ít so với tình huống là giả thuyết từ tựa.",
+      "why_funny": "Người xem tự cung cấp phần cảm xúc bị bỏ trống.",
+      "cultural_knowledge": "Biết kiểu bạn điềm nhiên",
+      "shorts_adaptation": "Giữ một vật đứng yên giữa hành động hỗn loạn",
+      "zero_budget": "Khả thi với thiết bị hiện có. Giữ một vật đứng yên giữa hành động hỗn loạn",
+      "related_original_ids": [
+        "N-E3",
+        "N-A4"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R15",
+      "label": "Moves you can use with your siblings to make your life at home more efficient. Part 9",
+      "author": "Daniel LaBelle",
+      "source_url": "https://www.youtube.com/shorts/QGOjy_QgZB8",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-16",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 1148508,
+        "duration_seconds": 17
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Visual Gags",
+        "Situational Comedy"
+      ],
+      "mechanisms": [
+        "exaggeration",
+        "timing"
+      ],
+      "context": "Anh chị em tối ưu việc nhà",
+      "setup": "Anh chị em tối ưu việc nhà. Hiệu suất được đẩy thành một màn phối hợp hình thể.",
+      "punchline_mechanism": "exaggeration + timing. Giả thuyết biên tập từ tiền đề: Hiệu suất được đẩy thành một màn phối hợp hình thể.",
+      "why_funny": "Hành động đi quá xa mục tiêu ban đầu.",
+      "cultural_knowledge": "Sống chung nhà",
+      "shorts_adaptation": "Hai tay cùng xử lý một đồ vật nhỏ",
+      "zero_budget": "Khả thi với thiết bị hiện có. Hai tay cùng xử lý một đồ vật nhỏ",
+      "related_original_ids": [
+        "N-E2",
+        "N-E4"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R16",
+      "label": "When You Tell Your Sibling NOT to Look",
+      "author": "Amyy Woahh",
+      "source_url": "https://www.youtube.com/shorts/t8jUHy--h5g",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-28",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 485333,
+        "duration_seconds": 23
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Relatable Humor",
+        "Irony"
+      ],
+      "mechanisms": [
+        "expectation violation",
+        "relatability"
+      ],
+      "context": "Cấm người thân nhìn",
+      "setup": "Cấm người thân nhìn. Câu cấm khiến người nghe càng muốn nhìn.",
+      "punchline_mechanism": "expectation violation + relatability. Giả thuyết biên tập từ tiền đề: Câu cấm khiến người nghe càng muốn nhìn.",
+      "why_funny": "Lệnh càng rõ thì cám dỗ càng lớn.",
+      "cultural_knowledge": "Quan hệ anh chị em",
+      "shorts_adaptation": "Hai miếng giấy và một dấu niêm phong",
+      "zero_budget": "Khả thi với thiết bị hiện có. Hai miếng giấy và một dấu niêm phong",
+      "related_original_ids": [
+        "N-B1",
+        "N-E1"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R17",
+      "label": "POV: You’re the Only One Cooking on Thanksgiving",
+      "author": "Nathan Doan Comedy",
+      "source_url": "https://www.youtube.com/shorts/x3N9fzxdQfs",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-26",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 197070,
+        "duration_seconds": 97
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Relatable Humor",
+        "Situational Comedy"
+      ],
+      "mechanisms": [
+        "relatability"
+      ],
+      "context": "Một người nấu cả bữa lễ",
+      "setup": "Một người nấu cả bữa lễ. Công việc tập thể dồn vào một người.",
+      "punchline_mechanism": "relatability. Giả thuyết biên tập từ tiền đề: Công việc tập thể dồn vào một người.",
+      "why_funny": "Lời hứa giúp đỡ đối lập với việc thực tế.",
+      "cultural_knowledge": "Thanksgiving; có thể đổi sang bữa chung",
+      "shorts_adaptation": "Một đôi tay và nhiều đĩa, bỏ chi tiết ngày lễ",
+      "zero_budget": "Khả thi với thiết bị hiện có. Một đôi tay và nhiều đĩa, bỏ chi tiết ngày lễ",
+      "related_original_ids": [
+        "N-E1",
+        "N-E5"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Theo mùa, có thể trở lại hằng năm.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R18",
+      "label": "Sleeping Over On The Couch And Their Entire Family Wakes Up.",
+      "author": "Ryan HD",
+      "source_url": "https://www.youtube.com/shorts/-PKMTauCEZM",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-22",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 1845244,
+        "duration_seconds": 12
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Relatable Humor",
+        "Situational Comedy"
+      ],
+      "mechanisms": [
+        "visual contradiction",
+        "timing"
+      ],
+      "context": "Khách ngủ nhờ trên sofa",
+      "setup": "Khách ngủ nhờ trên sofa. Không gian ngủ của khách cũng là phòng sinh hoạt của chủ.",
+      "punchline_mechanism": "visual contradiction + timing. Giả thuyết biên tập từ tiền đề: Không gian ngủ của khách cũng là phòng sinh hoạt của chủ.",
+      "why_funny": "Cùng nơi, hai bên muốn hai điều trái ngược.",
+      "cultural_knowledge": "Từng ngủ nhờ",
+      "shorts_adaptation": "Biểu diễn sự xung đột bằng hai đồ vật",
+      "zero_budget": "Khả thi với thiết bị hiện có. Biểu diễn sự xung đột bằng hai đồ vật",
+      "related_original_ids": [
+        "N-C1",
+        "N-E3"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R19",
+      "label": "Casual vs. competitive gamers when choosing a controller",
+      "author": "Greg Renko",
+      "source_url": "https://www.youtube.com/shorts/kLSOSpQElEA",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-29",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 193931,
+        "duration_seconds": 69
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Gaming Humor",
+        "Irony"
+      ],
+      "mechanisms": [
+        "exaggeration",
+        "relatability"
+      ],
+      "context": "Hai kiểu người mua tay cầm",
+      "setup": "Hai kiểu người mua tay cầm. Cùng quyết định nhỏ nhưng độ nghiêm túc khác nhau.",
+      "punchline_mechanism": "exaggeration + relatability. Giả thuyết biên tập từ tiền đề: Cùng quyết định nhỏ nhưng độ nghiêm túc khác nhau.",
+      "why_funny": "Hai tiêu chuẩn đặt cạnh nhau khiến cả hai nổi bật.",
+      "cultural_knowledge": "Chơi giải trí và chơi thi đấu",
+      "shorts_adaptation": "Hai thẻ lựa chọn giao diện gốc",
+      "zero_budget": "Khả thi với thiết bị hiện có. Hai thẻ lựa chọn giao diện gốc",
+      "related_original_ids": [
+        "N-D1",
+        "N-B5"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R20",
+      "label": "I Just Cleaned!!!!",
+      "author": "The Land Of Boggs",
+      "source_url": "https://www.youtube.com/shorts/h6HNrU7P0hA",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-30",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 802965,
+        "duration_seconds": 17
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Relatable Humor",
+        "Situational Comedy"
+      ],
+      "mechanisms": [
+        "timing",
+        "relatability"
+      ],
+      "context": "Vừa dọn dẹp xong",
+      "setup": "Vừa dọn dẹp xong. Tựa nhấn thời điểm thành quả dễ bị phá nhất.",
+      "punchline_mechanism": "timing + relatability. Giả thuyết biên tập từ tiền đề: Tựa nhấn thời điểm thành quả dễ bị phá nhất.",
+      "why_funny": "Người xem tự đoán điều sẽ phá sự yên ổn.",
+      "cultural_knowledge": "Việc nhà",
+      "shorts_adaptation": "Trước/sau trong một khung thật",
+      "zero_budget": "Khả thi với thiết bị hiện có. Trước/sau trong một khung thật",
+      "related_original_ids": [
+        "N-E4",
+        "N-F2",
+        "N-F5"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R21",
+      "label": "SHARING CANDY BE LIKE:",
+      "author": "Amyy Woahh",
+      "source_url": "https://www.youtube.com/shorts/n9xpMumQFNg",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-12-03",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 237808,
+        "duration_seconds": 28
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Relatable Humor",
+        "Situational Comedy"
+      ],
+      "mechanisms": [
+        "relatability"
+      ],
+      "context": "Chia kẹo",
+      "setup": "Chia kẹo. Số lượng có hạn tạo khoảng cách giữa phép lịch sự và ham muốn.",
+      "punchline_mechanism": "relatability. Giả thuyết biên tập từ tiền đề: Số lượng có hạn tạo khoảng cách giữa phép lịch sự và ham muốn.",
+      "why_funny": "Người xem có thể đứng ở cả hai phía.",
+      "cultural_knowledge": "Chia đồ ăn",
+      "shorts_adaptation": "Đếm vật qua hai bàn tay, không nhãn hiệu",
+      "zero_budget": "Khả thi với thiết bị hiện có. Đếm vật qua hai bàn tay, không nhãn hiệu",
+      "related_original_ids": [
+        "N-E1",
+        "N-B3"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R22",
+      "label": "Falling Asleep On The Couch As A Kid VS As An Adult.",
+      "author": "Ryan HD",
+      "source_url": "https://www.youtube.com/shorts/Gs4DDSUPIeQ",
+      "platform": "YouTube Shorts",
+      "publication_date": "2026-11-17",
+      "observation_date": "2026-12-05",
+      "metrics": {
+        "views": 8049210,
+        "duration_seconds": 17
+      },
+      "verification_status": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối",
+      "humor_categories": [
+        "Relatable Humor",
+        "Irony"
+      ],
+      "mechanisms": [
+        "reversal",
+        "relatability"
+      ],
+      "context": "Ngủ quên trên sofa khi nhỏ và khi lớn",
+      "setup": "Ngủ quên trên sofa khi nhỏ và khi lớn. Cùng hành động đổi ý nghĩa theo tuổi.",
+      "punchline_mechanism": "reversal + relatability. Giả thuyết biên tập từ tiền đề: Cùng hành động đổi ý nghĩa theo tuổi.",
+      "why_funny": "So sánh dùng ký ức để người xem tự tạo điểm rơi.",
+      "cultural_knowledge": "Có trải nghiệm ngủ gật",
+      "shorts_adaptation": "Một góc máy, hai kích thước đạo cụ",
+      "zero_budget": "Khả thi với thiết bị hiện có. Một góc máy, hai kích thước đạo cụ",
+      "related_original_ids": [
+        "N-F1",
+        "N-E2"
+      ],
+      "provenance": "Bài có ngày đăng; chưa chứng minh là lần đầu xuất hiện cơ chế hoặc nguồn âm thanh.",
+      "estimated_lifespan": "Cơ chế có thể dùng nhiều tháng; chưa đo tuổi thọ bài.",
+      "copyright_risk": "Clip, thiết kế và âm nguồn có quyền; chỉ học cấu trúc.",
+      "advertiser_suitability": "Bản triển khai gốc, nhẹ nhàng có thể phù hợp; chưa duyệt quảng cáo.",
+      "fit": "Cao cho thử nghiệm cấu trúc",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "label": "Kính xe có thuê bao",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y97fgp/me_irl/",
+      "platform": "Reddit",
+      "publication_date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "supporting_source": "https://memestand.com/archive/2026-12-01.html",
+      "verification_status": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache.",
+      "metrics": {
+        "reddit_score": 44346,
+        "comments": 299
+      },
+      "humor_categories": [
+        "Satire",
+        "Relatable Humor"
+      ],
+      "mechanisms": [
+        "literal interpretation",
+        "escalation"
+      ],
+      "context": "Dịch vụ thuê bao xâm nhập việc lái xe",
+      "setup": "Kính xe xuất hiện quảng cáo",
+      "punchline_mechanism": "Khóa tính năng chuyển thành một bất tiện vật lý dễ thấy",
+      "why_funny": "Khóa tính năng chuyển thành một bất tiện vật lý dễ thấy",
+      "cultural_knowledge": "Subscription và quảng cáo",
+      "shorts_adaptation": "Một màn giấy trượt vào trước đồ gia dụng",
+      "zero_budget": "Một màn giấy trượt vào trước đồ gia dụng",
+      "related_original_ids": [
+        "N-B1",
+        "N-E5"
+      ],
+      "provenance": "Chỉ xác nhận bản lưu truyền; chưa xác minh tác giả đầu tiên.",
+      "estimated_lifespan": "Bài nổi bật trong ngày; cơ chế sinh hoạt có thể kéo dài nhiều tháng.",
+      "copyright_risk": "Ảnh, video và bố cục cụ thể của bài có quyền.",
+      "advertiser_suitability": "Khả thi khi tự dựng nhẹ nhàng; tránh gây nguy hiểm hoặc nhắm người thật.",
+      "fit": "Cao nếu thay hẳn bối cảnh và kết cục.",
+      "id": "R23",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication_utc",
+      "metadata_url": "https://www.reddit.com/r/me_irl/comments/1y97fgp/me_irl/.json",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "label": "Cãi nhau gặp vật thể vô lý",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1ya3tqc/me_irl/",
+      "platform": "Reddit",
+      "publication_date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "supporting_source": "https://memestand.com/archive/2026-12-01.html",
+      "verification_status": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache.",
+      "metrics": {
+        "reddit_score": 23195,
+        "comments": 91
+      },
+      "humor_categories": [
+        "Absurd Humor",
+        "Situational Comedy"
+      ],
+      "mechanisms": [
+        "misdirection",
+        "timing"
+      ],
+      "context": "Hai người cãi nhau trong xe",
+      "setup": "Một cảnh ngoài cửa sổ chen ngang",
+      "punchline_mechanism": "Cơn giận mất nhịp vì hai người phải cùng nhận ra điều lạ",
+      "why_funny": "Cơn giận mất nhịp vì hai người phải cùng nhận ra điều lạ",
+      "cultural_knowledge": "Trải nghiệm tranh cãi",
+      "shorts_adaptation": "Hai nét mặt bằng bóng và một vật đi ngang",
+      "zero_budget": "Hai nét mặt bằng bóng và một vật đi ngang",
+      "related_original_ids": [
+        "N-A2",
+        "N-E3",
+        "N-B5"
+      ],
+      "provenance": "Chỉ xác nhận bản lưu truyền; chưa xác minh tác giả đầu tiên.",
+      "estimated_lifespan": "Bài nổi bật trong ngày; cơ chế sinh hoạt có thể kéo dài nhiều tháng.",
+      "copyright_risk": "Ảnh, video và bố cục cụ thể của bài có quyền.",
+      "advertiser_suitability": "Khả thi khi tự dựng nhẹ nhàng; tránh gây nguy hiểm hoặc nhắm người thật.",
+      "fit": "Cao nếu thay hẳn bối cảnh và kết cục.",
+      "id": "R24",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication_utc",
+      "metadata_url": "https://www.reddit.com/r/me_irl/comments/1ya3tqc/me_irl/.json",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "label": "Đồ chơi mua bằng tiền người lớn",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y9yemf/me_irl/",
+      "platform": "Reddit",
+      "publication_date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "supporting_source": "https://memestand.com/archive/2026-12-01.html",
+      "verification_status": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache.",
+      "metrics": {
+        "reddit_score": 17618,
+        "comments": 259
+      },
+      "humor_categories": [
+        "Irony",
+        "Relatable Humor"
+      ],
+      "mechanisms": [
+        "reversal"
+      ],
+      "context": "Người lớn bị chê mua đồ trẻ con",
+      "setup": "Đặt phán xét bên cạnh mục tiêu từ thời bé",
+      "punchline_mechanism": "Cùng việc mua sắm có thể biểu hiện sự trưởng thành",
+      "why_funny": "Cùng việc mua sắm có thể biểu hiện sự trưởng thành",
+      "cultural_knowledge": "Độc lập tài chính cá nhân",
+      "shorts_adaptation": "Hai hóa đơn hư cấu khác thời điểm",
+      "zero_budget": "Hai hóa đơn hư cấu khác thời điểm",
+      "related_original_ids": [
+        "N-E4",
+        "N-B3"
+      ],
+      "provenance": "Chỉ xác nhận bản lưu truyền; chưa xác minh tác giả đầu tiên.",
+      "estimated_lifespan": "Bài nổi bật trong ngày; cơ chế sinh hoạt có thể kéo dài nhiều tháng.",
+      "copyright_risk": "Ảnh, video và bố cục cụ thể của bài có quyền.",
+      "advertiser_suitability": "Khả thi khi tự dựng nhẹ nhàng; tránh gây nguy hiểm hoặc nhắm người thật.",
+      "fit": "Cao nếu thay hẳn bối cảnh và kết cục.",
+      "id": "R25",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication_utc",
+      "metadata_url": "https://www.reddit.com/r/me_irl/comments/1y9yemf/me_irl/.json",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "label": "Điện ảnh và câu trả lời thực dụng",
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y9uptn/weird_how_every_movie_and_tv_cop_seem_to_gather/",
+      "platform": "Reddit",
+      "publication_date": "2026-12-01",
+      "first_seen_date": "2026-11-30",
+      "supporting_source": "https://memestand.com/archive/2026-12-01.html",
+      "verification_status": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache.",
+      "metrics": {
+        "reddit_score": 3350,
+        "comments": 140
+      },
+      "humor_categories": [
+        "Anti-jokes",
+        "Deadpan Humor"
+      ],
+      "mechanisms": [
+        "expectation violation",
+        "deadpan delivery"
+      ],
+      "context": "Cảnh hỏi cung trong phim",
+      "setup": "Chuẩn bị cho màn đấu trí phức tạp",
+      "punchline_mechanism": "Đáp án bình thường kết thúc luôn màn trình diễn",
+      "why_funny": "Đáp án bình thường kết thúc luôn màn trình diễn",
+      "cultural_knowledge": "Mô-típ cảnh sát điện ảnh",
+      "shorts_adaptation": "Bỏ bối cảnh pháp lý; cho thủ tục đơn giản ngắt một màn kịch",
+      "zero_budget": "Bỏ bối cảnh pháp lý; cho thủ tục đơn giản ngắt một màn kịch",
+      "related_original_ids": [
+        "N-A1",
+        "N-C3"
+      ],
+      "provenance": "Chỉ xác nhận bản lưu truyền; chưa xác minh tác giả đầu tiên.",
+      "estimated_lifespan": "Bài nổi bật trong ngày; cơ chế sinh hoạt có thể kéo dài nhiều tháng.",
+      "copyright_risk": "Ảnh, video và bố cục cụ thể của bài có quyền.",
+      "advertiser_suitability": "Khả thi khi tự dựng nhẹ nhàng; tránh gây nguy hiểm hoặc nhắm người thật.",
+      "fit": "Cao nếu thay hẳn bối cảnh và kết cục.",
+      "id": "R26",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication_utc",
+      "metadata_url": "https://www.reddit.com/r/dankmemes/comments/1y9uptn/weird_how_every_movie_and_tv_cop_seem_to_gather/.json",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "label": "Giọt dầu trượt đi",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y9gh9v/me_irl/",
+      "platform": "Reddit",
+      "publication_date": "2026-11-30",
+      "first_seen_date": "2026-11-30",
+      "supporting_source": "https://memestand.com/archive/2026-12-01.html",
+      "verification_status": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache.",
+      "metrics": {
+        "reddit_score": 12403,
+        "comments": 42
+      },
+      "humor_categories": [
+        "Visual Gags",
+        "Absurd Humor"
+      ],
+      "mechanisms": [
+        "visual contradiction",
+        "exaggeration"
+      ],
+      "context": "Nấu ăn ở nhà",
+      "setup": "Một người tí hon đại diện cho dầu trên chảo",
+      "punchline_mechanism": "Chuyển động quen thuộc được giải thích bằng ý chí của vật",
+      "why_funny": "Chuyển động quen thuộc được giải thích bằng ý chí của vật",
+      "cultural_knowledge": "Nấu bằng chảo",
+      "shorts_adaptation": "Diễn chuyển động qua bóng giấy tự làm",
+      "zero_budget": "Diễn chuyển động qua bóng giấy tự làm",
+      "related_original_ids": [
+        "N-A4",
+        "N-A5"
+      ],
+      "provenance": "Chỉ xác nhận bản lưu truyền; chưa xác minh tác giả đầu tiên.",
+      "estimated_lifespan": "Bài nổi bật trong ngày; cơ chế sinh hoạt có thể kéo dài nhiều tháng.",
+      "copyright_risk": "Ảnh, video và bố cục cụ thể của bài có quyền.",
+      "advertiser_suitability": "Khả thi khi tự dựng nhẹ nhàng; tránh gây nguy hiểm hoặc nhắm người thật.",
+      "fit": "Cao nếu thay hẳn bối cảnh và kết cục.",
+      "id": "R27",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication_utc",
+      "metadata_url": "https://www.reddit.com/r/me_irl/comments/1y9gh9v/me_irl/.json",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "label": "Độ khó cảnh sát qua đời game",
+      "source_url": "https://www.reddit.com/r/memes/comments/1y9xujq/gigachad_patrol/",
+      "platform": "Reddit",
+      "publication_date": "2026-12-01",
+      "first_seen_date": "2026-12-01",
+      "supporting_source": "https://memestand.com/archive/2026-12-01.html",
+      "verification_status": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache.",
+      "metrics": {
+        "reddit_score": 14482,
+        "comments": 413
+      },
+      "humor_categories": [
+        "Gaming Humor",
+        "Meme Humor"
+      ],
+      "mechanisms": [
+        "exaggeration",
+        "visual contradiction"
+      ],
+      "context": "So sánh hai thế hệ game",
+      "setup": "Một hình ảnh yếu đối chiếu hình ảnh lực lưỡng",
+      "punchline_mechanism": "Trải nghiệm độ khó biến thành một chênh lệch cơ thể tức thì",
+      "why_funny": "Trải nghiệm độ khó biến thành một chênh lệch cơ thể tức thì",
+      "cultural_knowledge": "GTA và template nhân vật",
+      "shorts_adaptation": "Hai âm lượng tin nhắn hoặc hai cỡ tem; bỏ toàn bộ IP",
+      "zero_budget": "Hai âm lượng tin nhắn hoặc hai cỡ tem; bỏ toàn bộ IP",
+      "related_original_ids": [
+        "N-D5",
+        "N-B2"
+      ],
+      "provenance": "Chỉ xác nhận bản lưu truyền; chưa xác minh tác giả đầu tiên.",
+      "estimated_lifespan": "Vài tuần quanh game; so sánh hai phiên bản có thể tái dùng.",
+      "copyright_risk": "Cao: template nhân vật và game.",
+      "advertiser_suitability": "Khả thi khi tự dựng nhẹ nhàng; tránh gây nguy hiểm hoặc nhắm người thật.",
+      "fit": "Cao nếu thay hẳn bối cảnh và kết cục.",
+      "id": "R28",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication_utc",
+      "metadata_url": "https://www.reddit.com/r/memes/comments/1y9xujq/gigachad_patrol/.json",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "platform": "TikTok",
+      "label": "Lời tự sự bị ngắt nhịp",
+      "source_url": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+      "publication_date": "2026-11-13",
+      "metrics": {
+        "views_over": 36000000,
+        "window_days": 6
+      },
+      "humor_categories": [
+        "Deadpan Humor",
+        "Internet Humor"
+      ],
+      "mechanisms": [
+        "callback",
+        "timing"
+      ],
+      "context": "Một nhân vật kể về kỷ luật bản thân",
+      "setup": "Âm nhỏ và động tác bóng rổ liên tục cắt ngang giọng nghiêm nghị",
+      "punchline_mechanism": "Khoảng cách giữa tự đánh giá và điều người xem thấy",
+      "why_funny": "Khoảng cách giữa tự đánh giá và điều người xem thấy",
+      "cultural_knowledge": "Văn hóa khoe kỷ luật; Roblox",
+      "shorts_adaptation": "Thu một âm đồ vật riêng, cho âm quay lại với nghĩa mới",
+      "zero_budget": "Thu một âm đồ vật riêng, cho âm quay lại với nghĩa mới",
+      "related_original_ids": [
+        "N-B2",
+        "N-D2"
+      ],
+      "provenance": "Phiên bản đầu mà nguồn tìm được; tham chiếu meme kỷ luật có trước.",
+      "verification_status": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng.",
+      "estimated_lifespan": "Giả thuyết vài tuần cho biến thể; chỉ giữ cơ chế sau khi người xem quên meme.",
+      "copyright_risk": "Cao nếu lấy âm, hình nhân vật hay clip viral.",
+      "advertiser_suitability": "Khả thi với asset gốc, phù hợp ngữ cảnh.",
+      "fit": "Tham khảo cơ chế; loại bỏ IP và audio nguồn.",
+      "id": "R29",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "platform": "TikTok",
+      "label": "Hồ sơ sự cố không tồn tại",
+      "source_url": "https://knowyourmeme.com/memes/jupiter-incident-2011",
+      "publication_date": "2026-11-21",
+      "metrics": {
+        "views_over": 1600000,
+        "window_days": 2
+      },
+      "humor_categories": [
+        "Dark Humor",
+        "Satire"
+      ],
+      "mechanisms": [
+        "deadpan delivery",
+        "incongruity"
+      ],
+      "context": "Chuyện không gian hư cấu kể như tư liệu tìm thấy",
+      "setup": "Âm hộp đen được dùng làm chứng cho lịch sử bịa",
+      "punchline_mechanism": "Vẻ đáng tin của tư liệu va với một tiền đề quá vô lý",
+      "why_funny": "Vẻ đáng tin của tư liệu va với một tiền đề quá vô lý",
+      "cultural_knowledge": "Streamer và lore của cộng đồng",
+      "shorts_adaptation": "Tạo biên bản hư cấu cho việc vặt; bỏ danh tính và giọng người thật",
+      "zero_budget": "Tạo biên bản hư cấu cho việc vặt; bỏ danh tính và giọng người thật",
+      "related_original_ids": [
+        "N-C4",
+        "N-F1"
+      ],
+      "provenance": "Ngày phiên bản sớm nhất theo KYM; 2011 nằm trong fiction.",
+      "verification_status": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng.",
+      "estimated_lifespan": "Giả thuyết vài tuần cho biến thể; chỉ giữ cơ chế sau khi người xem quên meme.",
+      "copyright_risk": "Cao nếu lấy âm, hình nhân vật hay clip viral.",
+      "advertiser_suitability": "Chỉ dùng tai nạn đồ vật hư cấu, tránh thảm kịch thật.",
+      "fit": "Tham khảo cơ chế; loại bỏ IP và audio nguồn.",
+      "id": "R30",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "platform": "TikTok",
+      "label": "Điệu ăn mừng cho việc rất nhỏ",
+      "source_url": "https://knowyourmeme.com/memes/jason-with-two-apples-2apples",
+      "publication_date": "2026-11-20",
+      "metrics": {
+        "views_over": 3900000,
+        "likes": 1100000,
+        "comments": 7700,
+        "window_days": 11
+      },
+      "humor_categories": [
+        "Anti-jokes",
+        "Gaming Humor"
+      ],
+      "mechanisms": [
+        "incongruity",
+        "expectation violation"
+      ],
+      "context": "Nhân vật game cầm hai trái cây",
+      "setup": "Tiêu đề báo trước chính xác hành động bình thường",
+      "punchline_mechanism": "Người xem chờ một lý do lớn hơn, nhưng biểu cảm tự nó thành phần thưởng",
+      "why_funny": "Người xem chờ một lý do lớn hơn, nhưng biểu cảm tự nó thành phần thưởng",
+      "cultural_knowledge": "GTA giúp nhận diện; tiền đề thị giác vẫn đọc được",
+      "shorts_adaptation": "Cho đồ vật tự tổ chức lễ mừng một việc nhỏ, dùng âm gốc",
+      "zero_budget": "Cho đồ vật tự tổ chức lễ mừng một việc nhỏ, dùng âm gốc",
+      "related_original_ids": [
+        "N-A5",
+        "N-D4",
+        "N-D1"
+      ],
+      "provenance": "Nguồn mô tả là bản gốc của format này.",
+      "verification_status": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng.",
+      "estimated_lifespan": "Giả thuyết vài tuần cho biến thể; chỉ giữ cơ chế sau khi người xem quên meme.",
+      "copyright_risk": "Cao nếu lấy âm, hình nhân vật hay clip viral.",
+      "advertiser_suitability": "Khả thi với asset gốc, phù hợp ngữ cảnh.",
+      "fit": "Tham khảo cơ chế; loại bỏ IP và audio nguồn.",
+      "id": "R31",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "platform": "X",
+      "label": "Đăng lại điệu nhảy trái cây",
+      "source_url": "https://knowyourmeme.com/memes/jason-with-two-apples-2apples",
+      "publication_date": "2026-11-22",
+      "metrics": {
+        "likes_over": 164000,
+        "reposts_over": 23000,
+        "window_days": 7
+      },
+      "humor_categories": [
+        "Meme Humor"
+      ],
+      "mechanisms": [
+        "callback"
+      ],
+      "context": "Cộng đồng X gặp lại video hai trái cây",
+      "setup": "Người đăng diễn giải cảm giác thay cho hành động",
+      "punchline_mechanism": "Thú vị một phần vì nhận ra lại clip",
+      "why_funny": "Thú vị một phần vì nhận ra lại clip",
+      "cultural_knowledge": "Biết phiên bản TikTok",
+      "shorts_adaptation": "Chỉ học việc đổi góc nhìn, không đưa repost vào bản dựng",
+      "zero_budget": "Chỉ học việc đổi góc nhìn, không đưa repost vào bản dựng",
+      "related_original_ids": [
+        "N-B4"
+      ],
+      "provenance": "Repost của mẫu TikTok 20/11. Cùng family; không tính thành trend mới.",
+      "verification_status": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng.",
+      "estimated_lifespan": "Giả thuyết vài tuần cho biến thể; chỉ giữ cơ chế sau khi người xem quên meme.",
+      "copyright_risk": "Cao nếu lấy âm, hình nhân vật hay clip viral.",
+      "advertiser_suitability": "Khả thi với asset gốc, phù hợp ngữ cảnh.",
+      "fit": "Tham khảo cơ chế; loại bỏ IP và audio nguồn.",
+      "id": "R32",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "8–30d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "platform": "Instagram Reels",
+      "label": "Gói snack trở thành lời tiên báo",
+      "source_url": "https://knowyourmeme.com/memes/remember-november-2026-is-coming",
+      "publication_date": "2026-09-07",
+      "metrics": {
+        "likes_over": 92000,
+        "window_days": 3
+      },
+      "humor_categories": [
+        "Irony",
+        "Internet Humor"
+      ],
+      "mechanisms": [
+        "callback",
+        "misdirection"
+      ],
+      "context": "Lời tiên báo gắn với gấu Bắc Cực nhiều năm trước",
+      "setup": "Ngày hết hạn trên món đồ đặt cạnh một lời nhắc bí ẩn",
+      "punchline_mechanism": "Một chi tiết có thật trông như bằng chứng cho chuyện vô lý",
+      "why_funny": "Một chi tiết có thật trông như bằng chứng cho chuyện vô lý",
+      "cultural_knowledge": "Meme gấu 2023 và bản nhạc nhắc tháng 11",
+      "shorts_adaptation": "Để một ngày in trên đạo cụ riêng khớp chi tiết đã gieo ở đầu phim",
+      "zero_budget": "Để một ngày in trên đạo cụ riêng khớp chi tiết đã gieo ở đầu phim",
+      "related_original_ids": [
+        "N-A1",
+        "N-F3",
+        "N-F4"
+      ],
+      "provenance": "Biến thể của hình 2023 và bản hát 28/08/2026; không phải meme mới tháng 12.",
+      "verification_status": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng.",
+      "estimated_lifespan": "Giả thuyết vài tuần cho biến thể; chỉ giữ cơ chế sau khi người xem quên meme.",
+      "copyright_risk": "Cao nếu lấy âm, hình nhân vật hay clip viral.",
+      "advertiser_suitability": "Khả thi với asset gốc, phù hợp ngữ cảnh.",
+      "fit": "Tham khảo cơ chế; loại bỏ IP và audio nguồn.",
+      "id": "R33",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "31–90d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "platform": "X",
+      "label": "Nhân vật ít lời lạc vào phông khác",
+      "source_url": "https://x.com/mimyiku/status/2127452153610391635",
+      "publication_date": "2026-11-30",
+      "metrics": {
+        "views_approx": 104000,
+        "reported_in": "archive 01/12"
+      },
+      "humor_categories": [
+        "Gaming Humor",
+        "Deadpan Humor"
+      ],
+      "mechanisms": [
+        "incongruity",
+        "deadpan delivery"
+      ],
+      "context": "Persona ít lời của Jason bị đặt ngoài thế giới của mình",
+      "setup": "Cùng một phản ứng có vẻ dùng được trong bối cảnh bất khả",
+      "punchline_mechanism": "Vẻ bình thản thành cái neo để so độ kỳ lạ của phông",
+      "why_funny": "Vẻ bình thản thành cái neo để so độ kỳ lạ của phông",
+      "cultural_knowledge": "Jason và Backrooms",
+      "shorts_adaptation": "Một con dấu từ chối bình thản giữa ba bối cảnh tự dựng",
+      "zero_budget": "Một con dấu từ chối bình thản giữa ba bối cảnh tự dựng",
+      "related_original_ids": [
+        "N-D1",
+        "N-A4"
+      ],
+      "provenance": "Biến thể gia đình meme đã xuất hiện tháng 11.",
+      "verification_status": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng.",
+      "estimated_lifespan": "Giả thuyết vài tuần cho biến thể; chỉ giữ cơ chế sau khi người xem quên meme.",
+      "copyright_risk": "Cao nếu lấy âm, hình nhân vật hay clip viral.",
+      "advertiser_suitability": "Khả thi với asset gốc, phù hợp ngữ cảnh.",
+      "fit": "Tham khảo cơ chế; loại bỏ IP và audio nguồn.",
+      "supporting_source": "https://memestand.com/archive/2026-12-01.html",
+      "id": "R34",
+      "observation_date": "2026-12-05",
+      "use": "research_only",
+      "window": "7d",
+      "date_type": "publication",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R35",
+      "platform": "Reddit",
+      "source_url": "https://www.reddit.com/r/dndmemes/comments/1y7xmze/you_have_to_respect_the_audacity/",
+      "label": "Ai xứng đáng nhận XP?",
+      "humor_categories": [
+        "Gaming Humor",
+        "Irony"
+      ],
+      "mechanisms": [
+        "incongruity",
+        "relatability"
+      ],
+      "context": "Thảo luận trong cộng đồng D&D.",
+      "setup": "Xếp phần thưởng kinh nghiệm cạnh vai trò chiến binh và pháp sư.",
+      "punchline_mechanism": "Lệch giữa đóng góp người chơi cảm thấy và phần thưởng hệ luật tính.",
+      "why_funny": "Hai phe có thể kể lại cùng một buổi chơi như hai câu chuyện công bằng trái ngược.",
+      "cultural_knowledge": "XP, class và khác biệt giữa các edition; rào cản cao.",
+      "shorts_adaptation": "Dùng một vật chứng rất rõ thay cho bảng luật.",
+      "zero_budget": "Hai icon và một đồng xu giấy.",
+      "related_original_ids": [
+        "N-D3",
+        "N-D4"
+      ],
+      "provenance": "Nguồn chính xác là thread; chưa xác định người sáng tác ảnh đầu tiên.",
+      "estimated_lifespan": "Bất công chia thưởng tồn tại lâu hơn tranh luận edition.",
+      "copyright_risk": "Cao khi dùng ảnh meme hoặc art rulebook.",
+      "advertiser_suitability": "Thấp rủi ro khi kể luật game hư cấu.",
+      "fit": "Trung bình; cần bỏ thuật ngữ.",
+      "use": "research_only",
+      "observation_date": "2026-12-05",
+      "publication_date": "2026-11-28",
+      "date_type": "publication_utc",
+      "metrics": {
+        "reddit_score": 250,
+        "comments": 47
+      },
+      "metadata_url": "https://www.reddit.com/r/dndmemes/comments/1y7xmze/you_have_to_respect_the_audacity/.json",
+      "verification_status": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache.",
+      "window": "8–30d",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    },
+    {
+      "id": "R36",
+      "label": "Lá thư ủng hộ chủ đội bóng",
+      "source_url": "https://www.mcsweeneys.net/articles/an-open-letter-to-baseball-team-owners-who-have-my-full-support-to-cancel-next-season",
+      "platform": "McSweeney’s",
+      "publication_date": "2026-12-03",
+      "date_type": "publication",
+      "observation_date": "2026-12-05",
+      "window": "7d",
+      "metrics": null,
+      "verification_status": "Đọc bài tác giả và ngày xuất bản; không thấy số tương tác.",
+      "humor_categories": [
+        "Satire",
+        "Sarcasm",
+        "Deadpan Humor"
+      ],
+      "mechanisms": [
+        "reversal",
+        "escalation",
+        "deadpan delivery"
+      ],
+      "context": "Thư ngỏ châm biếm về quan hệ giữa chủ đội bóng, cầu thủ và fan.",
+      "setup": "Người hâm mộ giả vờ hoan nghênh chủ đội hủy mùa giải.",
+      "punchline_mechanism": "Giữ giọng ủng hộ khi từng lý do lại cho thấy lợi ích của chủ đội đi ngược fan.",
+      "why_funny": "Người đọc phải tự đảo nghĩa từng lời khen để nghe thấy phản đối.",
+      "cultural_knowledge": "Bóng chày Mỹ và lợi ích thương mại; khó xuất khẩu nguyên bối cảnh.",
+      "estimated_lifespan": "Tính thời sự vài tuần; lời khen ngược có thể dùng lâu dài.",
+      "copyright_risk": "Văn phong và câu chữ của tác giả có quyền.",
+      "advertiser_suitability": "Với bản gốc, nhắm vào quy trình hư cấu thay vì tấn công cá nhân.",
+      "shorts_adaptation": "Cho đồ vật gửi thư cảm ơn về một chính sách làm nó khổ.",
+      "zero_budget": "Thư giấy tự viết và một insert hậu quả.",
+      "fit": "Trung bình do sắc thái tiếng Anh.",
+      "provenance": "Bài ký tên Ian Hosking.",
+      "related_original_ids": [
+        "N-B5",
+        "N-D2"
+      ],
+      "use": "research_only",
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+    }
+  ],
+  "original_index": [
+    {
+      "id": "N-A1",
+      "title": "The Lost Minute",
+      "reference_ids": [
+        "R01",
+        "R26",
+        "R33"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "A1",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-A2",
+      "title": "Quiet Please, We're Painting",
+      "reference_ids": [
+        "R02",
+        "R24"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "A2",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-A3",
+      "title": "Change for a Cloud",
+      "reference_ids": [
+        "R01",
+        "R03"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "A3",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-A4",
+      "title": "The Lighthouse Goes to Lunch",
+      "reference_ids": [
+        "R14",
+        "R27",
+        "R34"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "A4",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-A5",
+      "title": "The Backup Birthday",
+      "reference_ids": [
+        "R02",
+        "R04",
+        "R27",
+        "R31"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "A5",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-B1",
+      "title": "Muted by the Audience",
+      "reference_ids": [
+        "R16",
+        "R23"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "B1",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-B2",
+      "title": "The Kitchen Has a Sponsor",
+      "reference_ids": [
+        "R05",
+        "R28",
+        "R29"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "B2",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-B3",
+      "title": "Comments in Real Life",
+      "reference_ids": [
+        "R21",
+        "R25"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "B3",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-B4",
+      "title": "My Profile Picture Took PTO",
+      "reference_ids": [
+        "R05",
+        "R10",
+        "R32"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "B4",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-B5",
+      "title": "The Unboxing Channel for Boxes",
+      "reference_ids": [
+        "R19",
+        "R24",
+        "R36"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "B5",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-C1",
+      "title": "The Haunted Coat Check",
+      "reference_ids": [
+        "R06",
+        "R18"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "C1",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-C2",
+      "title": "Quiet Carriage",
+      "reference_ids": [
+        "R06",
+        "R07"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "C2",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-C3",
+      "title": "The Curse Has Office Hours",
+      "reference_ids": [
+        "R07",
+        "R26"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "C3",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-C4",
+      "title": "The Ghost in the Doorbell",
+      "reference_ids": [
+        "R08",
+        "R30"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "C4",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-C5",
+      "title": "Skeleton's First Snow Day",
+      "reference_ids": [
+        "R08"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "C5",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-D1",
+      "title": "The Health Bar Is a Patient",
+      "reference_ids": [
+        "R09",
+        "R19",
+        "R31",
+        "R34"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "D1",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-D2",
+      "title": "The Tutorial Needs Help",
+      "reference_ids": [
+        "R03",
+        "R11",
+        "R29",
+        "R36"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "D2",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-D3",
+      "title": "The Side Quest Adopts You",
+      "reference_ids": [
+        "R09",
+        "R13",
+        "R35"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "D3",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-D4",
+      "title": "One More Turn",
+      "reference_ids": [
+        "R10",
+        "R31",
+        "R35"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "D4",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-D5",
+      "title": "Friendly Fire Is Off",
+      "reference_ids": [
+        "R11",
+        "R12",
+        "R28"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "D5",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-E1",
+      "title": "One Item Per Customer",
+      "reference_ids": [
+        "R16",
+        "R17",
+        "R21"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "E1",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-E2",
+      "title": "The Grocery Divider",
+      "reference_ids": [
+        "R13",
+        "R15",
+        "R22"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "E2",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-E3",
+      "title": "The Quietest Snack",
+      "reference_ids": [
+        "R14",
+        "R18",
+        "R24"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "E3",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-E4",
+      "title": "Saving the Good Sticker",
+      "reference_ids": [
+        "R04",
+        "R15",
+        "R20",
+        "R25"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "E4",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-E5",
+      "title": "The Shared Umbrella",
+      "reference_ids": [
+        "R12",
+        "R17",
+        "R23"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "E5",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-F1",
+      "title": "The Exit Map Is Warm",
+      "reference_ids": [
+        "R06",
+        "R22",
+        "R30"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "F1",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-F2",
+      "title": "Return Address",
+      "reference_ids": [
+        "R20"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "F2",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-F3",
+      "title": "A Second Hand",
+      "reference_ids": [
+        "R33"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "F3",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-F4",
+      "title": "The Spare Doorstop",
+      "reference_ids": [
+        "R02",
+        "R33"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "F4",
+      "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-F5",
+      "title": "Last Call for Lost Property",
+      "reference_ids": [
+        "R20"
+      ],
+      "canonical_file": "ORIGINAL_IDEAS.md",
+      "phase3_slot": "F5",
+      "status": "original_pitch_pending_owner_review"
+    }
+  ]
+}

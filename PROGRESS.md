@@ -1,5 +1,19 @@
 # Tiến độ dự án
 
+## 05/12/2026 · Phase 3 — bổ sung nghiên cứu humor
+
+Đã lưu 36 mẫu tham khảo, gồm 22 YouTube Shorts, 7 bài Reddit và 7 quan sát còn lại từ các nền tảng/cộng đồng khác. Phân biệt bài mới, repost, snapshot và phán đoán biên tập. [Nguồn và quy trình tuần](research/humor/SOURCES.md). Đã phát triển [30 pitch gốc](research/humor/ORIGINAL_IDEAS.md) như nhánh thay thế có ID, sửa 30 ý tưởng hiện có và chỉnh sáu kịch bản. Giữ thứ tự đề xuất, ngân sách bổ sung 0 VNĐ. Chờ chủ dự án đánh giá; chưa sản xuất.
+
+## 05/12/2026 · Phase 3 — hoàn thành nghiên cứu chọn hướng
+
+Chủ dự án đã duyệt tạm hoãn Last30days, dùng web research và joke-engineering, giữ Python hiện hành cùng Remotion POC làm ứng viên. Đã bàn giao [đối thủ và cặp Shorts cùng tuổi](research/content_directions/COMPETITOR_ANALYSIS.md), [18 format](research/content_directions/FORMAT_COMPARISON.md), [30 ý tưởng](research/content_directions/VIDEO_IDEAS.md), [sáu kịch bản](research/content_directions/SAMPLE_SCRIPTS.md) và [đề xuất prototype](research/content_directions/TOP_3_RECOMMENDATIONS.md). Xếp hạng mức phù hợp dẫn đầu bởi E, D, A. Chi bổ sung 0 VNĐ. Chưa sản xuất, render, đăng, đổi pipeline hoặc chốt niche. Mốc kế tiếp do chủ dự án chọn ba prototype.
+
+## 05/12/2026 · Phase 2.2 — thử công cụ trên cùng một cảnh
+
+- Đã thử Last30days 4.9.0 với ba chủ đề qua Reddit và YouTube ẩn danh, đối chiếu web research. Reddit lỗi DNS, cả 10 URL YouTube trong JSON cuối đều cũ hơn 30 ngày. [Kết quả](research/skills/LAST30DAYS_TEST.md).
+- Đã xuất [POC Remotion 12 giây](exports/REMOTION_POC.mp4), xác minh hình, audio và giải mã 288 frame. Python đối chứng 12,47 s; Remotion 54,74 s. Chi bổ sung 0 VNĐ. [Benchmark](research/skills/REMOTION_BENCHMARK.md).
+- Chờ chủ dự án duyệt [quyết định tích hợp](research/skills/TOOL_INTEGRATION_DECISION.md) và chọn hướng nội dung. Pipeline chính vẫn dùng Python.
+
 ## 05/12/2026 · Phase 2.0.1 — Skill Expansion and Validation
 
 - Đã kiểm lại commit, Git blob và cài riêng joke-engineering 1.0 vào .agents/skills của D:/mmo. Codex skills/list xác nhận scope repo, enabled true. [Bằng chứng](research/skills/SKILL_SECURITY_REVIEW.md).

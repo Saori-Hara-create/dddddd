@@ -8,7 +8,15 @@ Sáu hướng ứng viên độc lập là Absurd Comedy, Internet Humor & Meme,
 
 Skill dự án joke-engineering nằm ở .agents/skills/joke-engineering, dùng khi cần chẩn đoán một gag. So sánh biên tập không phải số liệu khán giả. Xem [thử nghiệm đã lưu](research/skills/JOKE_ENGINEERING_TEST.md) trước khi lặp lại đánh giá.
 
-Kết hợp horror comedy, absurd humor, dark humor phù hợp quảng cáo, internet humor và văn hóa meme, gaming humor, relatable humor, What If comedy, unexpected plot twists và micro horror stories. Sự nhất quán đến từ nhân vật, cách nhìn thế giới, hình ảnh và nhịp kể. Horror chỉ là một sắc thái. Nghiên cứu video dài trước đây là tư liệu lịch sử. Năm format và các tên nhân vật đang là đề xuất thử nghiệm.
+Các chất liệu có thể thử riêng gồm horror comedy, absurd humor, dark humor phù hợp quảng cáo, internet humor và văn hóa meme, gaming humor, relatable humor, What If comedy, unexpected plot twists và micro horror stories. Chủ dự án sẽ chọn ba prototype sau vòng [so sánh hướng nội dung](research/content_directions/TOP_3_RECOMMENDATIONS.md). Sự nhất quán đến từ nhân vật, cách nhìn thế giới, hình ảnh và nhịp kể. Horror chỉ là một sắc thái. Nghiên cứu video dài trước đây là tư liệu lịch sử. Năm format và các tên nhân vật đang là đề xuất thử nghiệm.
+
+## Quyết định công cụ đã duyệt ở Phase 3
+
+Tạm hoãn Last30days, dùng web research mặc định và tiếp tục dùng joke-engineering để sửa gag khi cần. Giữ Remotion POC và Python làm pipeline hiện hành. Remotion vẫn là ứng viên; so sánh bằng tổng giờ làm, công chỉnh sửa, chất lượng và khả năng bảo trì. Vòng chọn hướng này kết thúc tìm kiếm skill/công cụ tổng quát.
+
+## Tư liệu humor
+
+[Bản ghi R](research/humor/JOKE_DATABASE.json) chỉ dùng nghiên cứu. Nhánh N là pitch gốc liên kết vị trí A–F, cần chủ dự án duyệt trước sản xuất. Khi đã sản xuất chính thức, dùng [quy trình cập nhật hằng tuần](research/humor/SOURCES.md); tách ngày đăng, kỳ đo và repost khỏi trend mới.
 
 ## Nguồn lực
 
