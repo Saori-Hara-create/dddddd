@@ -20,3 +20,37 @@ Thứ tự sáu thành phần: phong cách hài /30, cơ chế /25, kể bằng 
 | S12 · [Wombat hình khối](https://www.youtube.com/shorts/axCjJzPt2AA) · YouTube Shorts | 17/11/2026 | Trang Shorts và bản ghi R02. Chưa kiểm điểm rơi cuối. | Đối chứng mới hơn về động vật và kết quả nhìn thấy trái kỳ vọng. Tựa đã nói ra điều lạ nên cấu trúc tò mò khác Reel. | 16 + 12 + 8 + 5 + 8 + 4 | 53 |
 
 S02 gần nhất ở màn trình diễn. S04 hữu ích hơn nếu thử nghiệm câu hỏi “bên trong có gì?” với một mô hình giấy. S07–S08 có cùng tổ tiên nên chỉ cho một tín hiệu độc lập về sức bền cơ chế. S10 và S09 là phim/đoạn trích, chỉ dùng đối chiếu thủ pháp.
+
+## Đối chiếu với REF-014
+
+Quan sát nguồn ngày 06/12/2026. Dùng truy vấn về mèo nhà gặp thành viên mới, truyền thói quen, lặp cùng hoạt động để kể quan hệ thay đổi. TikTok/X/Instagram chưa cho ví dụ đủ rõ ở lượt tra này. Các hàng dưới dựa trên mô tả của nhà phát hành hoặc bài cộng đồng, chưa xem lại từng khung. Điểm timing chỉ là ước tính độ gần về cấu trúc; độ chắc thấp hơn phần tiền đề. Thứ tự điểm như REF-001.
+
+| ID · nguồn | Ngày/kỳ nguồn | Điểm giống và cách dùng | Thành phần | Tổng |
+|---|---|---|---|---:|
+| S13 · [Dear Kitten](https://www.nestle.com/media/news/purina-friskies-dear-kitten-advertising) | 2014 | Mèo lâu năm truyền kinh nghiệm nhà cho lính mới. Đổi sang giọng của con vật khiến lời khuyên đời thường mang vẻ trịnh trọng. | 25/23/11/9/10/5 | 83 |
+| S14 · [Regarding the Dog](https://www.youtube.com/watch?v=3yNSF7ljOoU) | 07/10/2014 | Khi có thành viên thứ ba, hai nhân vật cũ cùng đứng về một phía. Có thể dùng một sự cố chung để cho thấy quan hệ đã đổi. | 24/20/11/8/9/5 | 77 |
+| S15 · [Her Cat Hates the New Kitten](https://www.youtube.com/watch?v=CtYe9Twzf6U) | 07/01/2024 | Ngay phần giới thiệu đã hứa thái độ của mèo nhà sẽ thay đổi. Hợp để so hook; tài liệu trang chưa xác nhận hình ảnh kết cụ thể. | 23/24/11/8/10/4 | 80 |
+| S16 · [Double Trouble](https://www.youtube.com/watch?v=3VLcLH97eRw) | 2011 | Kẻ mới đến gây xáo trộn sinh hoạt. Hài bằng hành động; phù hợp thử một gag lãnh thổ đọc được khi tắt âm. | 25/20/14/9/9/4 | 81 |
+| S17 · [Kitbull](https://www.pixar.com/kitbull) | 2019 | Hai con vật ban đầu xa lạ tạo được liên kết. Mẫu để so chuyển biến lòng tin qua khoảng cách nhân vật; sắc thái nặng hơn REF-014. | 15/22/14/7/8/3 | 69 |
+| S18 · [Feast](https://disneyanimation.com/shorts/feast/) | 2014 | Các bữa ăn lặp lại cho thấy quan hệ thay đổi. Gần nhất ở kỹ thuật dùng cùng một hoạt động để khán giả tự đo thời gian. | 19/23/14/10/9/5 | 80 |
+| S19 · [A new kitten has entered the chat](https://www.reddit.com/r/CatAdvice/comments/1xtlyve/a_new_kitten_has_entered_the_chat/) | 11/11/2026; cập nhật 21/11 | Lời kể và cập nhật cách nhau nhiều ngày giúp kiểm tính dễ đồng cảm của tiền đề. Bài chữ, thiếu bằng chứng dựng clip. | Thiếu dữ liệu hình và dựng | — |
+| S20 · [La Luna](https://www.pixar.com/la-luna) | 2011 | Người mới quan sát hai người đi trước và phải tìm cách riêng. Đối chứng cho biến thể nơi học trò tự giải quyết vấn đề. | 13/15/13/7/7/4 | 59 |
+| S21 · [Monster Monster](https://simonscat.com/watch) | chưa xác minh | Website tác giả mô tả hai mèo hợp tác trước máy hút bụi. Có thể dùng phản xạ đồng thời để chứng minh chúng thành một đội. | 24/18/13/8/8/5 | 76 |
+| S22 · [Dear Kitten: Modern Technology](https://www.multivu.com/players/English/9185151-purina-friskies-buzzfeed-dear-kitten-campaign-video/) | 2023 | Góc nhìn người đi trước được giữ khi đồ đạc trong nhà đổi mới. Một biến thể cùng series, không tính như bằng chứng phổ biến độc lập. | 22/17/10/7/8/5 | 69 |
+
+## Đối chiếu với REF-025
+
+Tìm theo ba thủ pháp: giải mã hành vi vật nuôi, phóng đại cấu tạo thành bối cảnh, gán cho con vật vai trò của con người. Nguồn dưới gồm năm bản ghi mới và năm bản ghi dùng lại. Điểm theo thứ tự phong cách /30, cơ chế /25, hình /15, timing /15, khán giả /10, khả thi /5. Với ví dụ chỉ kiểm được qua mô tả, điểm là ước lượng có độ chắc thấp, nhất là timing; không đại diện cho engagement. Hai bài chữ/tranh thiếu căn cứ tính tổng.
+
+| Mã · tác phẩm | Điểm giống, khác và giới hạn | Điểm | Tổng |
+|---|---|---|---:|
+| S23 · [True Facts About the Mantis Shrimp](https://www.youtube.com/watch?v=F5FEj9U-CJM) | Video trên kênh tác giả. Ghép giọng kể tài liệu và một đặc điểm động vật khó tin; không đủ bằng chứng để so từng nhịp cắt. | 24/20/10/7/8/4 | 73 |
+| S24 · [Why Does Your Cat’s Tongue Feel Like Sandpaper?](https://www.kqed.org/science/1391525/why-does-your-cats-tongue-feel-like-sandpaper) | Trang nhà sản xuất mô tả quay cận và quay tốc độ cao. Cùng phép chuyển từ cảm giác sang cơ chế nhìn thấy; ít nhấn cú hài đảo vai. | 9/22/14/7/9/3 | 64 |
+| S25 · [How to Pet a Kitty](https://theoatmeal.com/comics/kitty_pet) | Truyện tranh dạng hướng dẫn người nuôi. Có thể thử một sơ đồ châm biếm bằng giấy; thiếu căn cứ so timing video. | — | — |
+| S26 · [Walk on the Wild Side · Episode One Preview](https://www.youtube.com/watch?v=q-TxebxUD54) | Trang BBC giới thiệu hài lồng tiếng động vật. Cùng việc gán vai xã hội cho con vật nhưng dùng lời thoại thay cho minh họa cơ học. | 24/18/10/7/8/4 | 71 |
+| S27 · [uhhm what are they doing??](https://www.reddit.com/r/cats/comments/1oane02/uhhm_what_are_they_doing/) | Thảo luận tháng 10/2025 cho thấy cùng hành vi có thể bị đọc thành âu yếm hoặc tranh vị thế. Bình luận là phản ứng của cộng đồng, chưa đủ chấm dựng và chưa xác minh động cơ của con vật. | — | — |
+| S28 · [Wombat hình khối](https://www.youtube.com/shorts/axCjJzPt2AA) | Nguồn R02, tháng 11/2026. Đối chứng cho cách đặt một sự thật động vật đủ lạ ngay ở hook; metadata chưa cho biết nhịp kết. | 21/17/9/6/8/4 | 65 |
+| S29 · [Dear Kitten](https://www.nestle.com/media/news/purina-friskies-dear-kitten-advertising) | Biến quan hệ mèo nhà thành trật tự của người cũ và lính mới. Có thể học giọng nghiêm trang khi trao quyền cho một nhân vật nhỏ. | 25/20/10/8/9/5 | 77 |
+| S30 · [Regarding the Dog](https://www.youtube.com/watch?v=3yNSF7ljOoU) | Dùng góc nhìn mèo để đánh giá thành viên khác trong nhà. Ví dụ cùng series với Dear Kitten; chỉ là một họ thủ pháp. | 22/18/10/8/8/5 | 71 |
+| S31 · [Double Trouble](https://www.youtube.com/watch?v=3VLcLH97eRw) | Mâu thuẫn vị thế thể hiện qua chuyển động; tham khảo cho bản bỏ lời dẫn, còn ẩn dụ thuyết minh là khác biệt. | 22/16/12/8/9/4 | 71 |
+| S32 · [Mèo nhà gặp mèo con](https://www.tiktok.com/@badasses.anime/video/7708800645184195870) | Đã kiểm hình trực tiếp ở đợt trước. Cùng mô hình 3D, subtitle cụm ngắn và việc nhân hóa; REF-014 dùng tiến trình bốn tuần, REF-025 phóng đại một hành vi trong một buổi. | 25/18/14/11/10/4 | 82 |

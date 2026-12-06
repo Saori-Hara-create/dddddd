@@ -1,5 +1,17 @@
 # Tiến độ dự án
 
+## 06/12/2026 · Khảo sát creator PlayThisAnimation
+
+Đã xác minh handle qua TikTok oEmbed và lưu [phân tích năm bài](research/references/PLAYTHISANIMATION.md) từ metadata và transcript công khai. Có hai cặp bài cùng ngày để so quy mô tiếp cận. Chưa xác định liên hệ với MP4 REF-025.
+
+## 06/12/2026 · REF-025, mèo và salon thu nhỏ
+
+Đã kiểm MP4 local 86,38 giây, lưu phân tích, 10 đối chiếu (5 nguồn mới, 5 nguồn đã có), 5 creator và 10 pitch. Chưa xác minh nguồn đăng hoặc nhạc. [Phân tích](research/references/REFERENCE_ANALYSIS.md) · [Ý tưởng](research/references/ADAPTATION_IDEAS.md).
+
+## 06/12/2026 · Bổ sung nguồn TikTok REF-014
+
+Đã nhận MP4, đối chiếu mã bài và watermark, kiểm khung hình và phụ đề đến hết 66,33 giây. Đã lưu [phân tích diễn biến](research/references/REFERENCE_ANALYSIS.md), 10 nguồn đối chiếu, 5 creator/nhà phát hành và [10 pitch nguyên bản](research/references/ADAPTATION_IDEAS.md). Đã kiểm một phần lời nói bằng nhận dạng cục bộ, chưa xác minh nhạc hoặc foley. MP4 vẫn ở ngoài repo.
+
 ## 06/12/2026 · Quản lý một kênh sau QA
 
 Đã bổ sung ba skill, CLI Python theo nguyên tắc dry-run, [hồ sơ kênh](channel/CHANNEL_PROFILE.md), avatar/banner mẫu, lịch đề xuất, tách sổ private và dữ liệu Analytics khỏi Git. Đã [kiểm thử mock](research/youtube/AUTOMATION_TEST_REPORT.md) và kiểm API theo [nguồn Google](research/youtube/YOUTUBE_API_AUDIT.md). Cấu hình mẫu ASSISTED, paused, giới hạn 0 lượt phát/ngày. Chi phí bổ sung 0 VNĐ. Bước cần chủ dự án quyết định là niche/tên/nhận diện; OAuth và một lần thử Private cần phê duyệt riêng. Chưa thực hiện thao tác kênh thật.

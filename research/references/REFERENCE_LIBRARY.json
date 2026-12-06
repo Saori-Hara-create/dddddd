@@ -1,5 +1,18 @@
 {
   "schema_version": 1,
+  "creator_profiles": [
+    {
+      "id": "CREATOR-001",
+      "origin": "owner",
+      "platform": "TikTok",
+      "handle": "@playthisanimation",
+      "url": "https://www.tiktok.com/@playthisanimation",
+      "observed_on": "2026-12-06",
+      "verification": "official_profile_oembed_and_secondary_transcripts",
+      "report": "PLAYTHISANIMATION.md",
+      "sample_video_ids": ["7710284303090879777", "7714838717763980566", "7714706578527587606", "7713373888616598806", "7713129439256661270"]
+    }
+  ],
   "joke_database": "../humor/JOKE_DATABASE.json",
   "records": [
     {
@@ -144,6 +157,203 @@
       "date_as_reported": "17/11/2026",
       "observed_on": "2026-12-06",
       "verification_note": "Trang Shorts và bản ghi R02. Chưa kiểm điểm rơi cuối."
+    },
+    {
+      "id": "REF-014",
+      "origin": "owner",
+      "platform": "TikTok",
+      "url": "https://www.tiktok.com/@badasses.anime/video/7708800645184195870",
+      "platform_video_id": "7708800645184195870",
+      "observed_on": "2026-12-06",
+      "verification": "local_visual_caption_sampling",
+      "status": "reviewed",
+      "verification_note": "Watermark và mã trong tên tệp khớp nguồn. Khung hình mỗi 2 giây, phụ đề mỗi 0,5 giây. Nhận dạng tiếng Anh cục bộ 14 giây đầu; nhạc/SFX chưa xác minh.",
+      "joke_record_id": null,
+      "duration_seconds": 66.33,
+      "frame_size": [
+        576,
+        1024
+      ],
+      "fps": 30,
+      "sha256": "1dc07425135ffe9fa3c8dadc236a9107d9bf4f01e2bd0423280bff58c2f52390"
+    },
+    {
+      "id": "REF-015",
+      "origin": "codex",
+      "label": "Dear Kitten",
+      "author": "BuzzFeed / Friskies",
+      "url": "https://www.nestle.com/media/news/purina-friskies-dear-kitten-advertising",
+      "date_as_reported": "2014",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-016",
+      "origin": "codex",
+      "label": "Regarding the Dog",
+      "author": "BuzzFeedVideo",
+      "url": "https://www.youtube.com/watch?v=3yNSF7ljOoU",
+      "date_as_reported": "07/10/2014",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-017",
+      "origin": "codex",
+      "label": "Her Cat Hates the New Kitten",
+      "author": "The Dodo",
+      "url": "https://www.youtube.com/watch?v=CtYe9Twzf6U",
+      "date_as_reported": "07/01/2024",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-018",
+      "origin": "codex",
+      "label": "Double Trouble",
+      "author": "Simon’s Cat",
+      "url": "https://www.youtube.com/watch?v=3VLcLH97eRw",
+      "date_as_reported": "2011",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-019",
+      "origin": "codex",
+      "label": "Kitbull",
+      "author": "Pixar / Rosana Sullivan",
+      "url": "https://www.pixar.com/kitbull",
+      "date_as_reported": "2019",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-020",
+      "origin": "codex",
+      "label": "Feast",
+      "author": "Walt Disney Animation Studios",
+      "url": "https://disneyanimation.com/shorts/feast/",
+      "date_as_reported": "2014",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-021",
+      "origin": "codex",
+      "label": "A new kitten has entered the chat",
+      "author": "r/CatAdvice",
+      "url": "https://www.reddit.com/r/CatAdvice/comments/1xtlyve/a_new_kitten_has_entered_the_chat/",
+      "date_as_reported": "11/11/2026; cập nhật 21/11",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-022",
+      "origin": "codex",
+      "label": "La Luna",
+      "author": "Pixar / Enrico Casarosa",
+      "url": "https://www.pixar.com/la-luna",
+      "date_as_reported": "2011",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-023",
+      "origin": "codex",
+      "label": "Monster Monster",
+      "author": "Simon’s Cat",
+      "url": "https://simonscat.com/watch",
+      "date_as_reported": "chưa xác minh",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-024",
+      "origin": "codex",
+      "label": "Dear Kitten: Modern Technology",
+      "author": "Friskies / BuzzFeed",
+      "url": "https://www.multivu.com/players/English/9185151-purina-friskies-buzzfeed-dear-kitten-campaign-video/",
+      "date_as_reported": "2023",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-025",
+      "origin": "owner",
+      "platform": "unknown",
+      "url": null,
+      "file_name": "tiktok_video.mp4",
+      "sha256": "b1b8a3c10594302fd3c40d0224b831f2f44708dc2fb9aebc11b74abf5093ae0e",
+      "observed_on": "2026-12-06",
+      "verification": "local_visual_caption_sampling",
+      "verification_note": "Khung hình mỗi 3 s, đoạn cuối mỗi 0,5 s, ASR tiếng Anh 17 s đầu. Chưa định danh bản đăng hoặc tác giả.",
+      "duration_seconds": 86.38,
+      "frame_size": [
+        576,
+        1024
+      ],
+      "fps": 24,
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-026",
+      "label": "True Facts About the Mantis Shrimp",
+      "author": "Ze Frank",
+      "url": "https://www.youtube.com/watch?v=F5FEj9U-CJM",
+      "origin": "codex",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-027",
+      "label": "Why Does Your Cat’s Tongue Feel Like Sandpaper?",
+      "author": "KQED / Deep Look",
+      "url": "https://www.kqed.org/science/1391525/why-does-your-cats-tongue-feel-like-sandpaper",
+      "origin": "codex",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-028",
+      "label": "How to Pet a Kitty",
+      "author": "The Oatmeal",
+      "url": "https://theoatmeal.com/comics/kitty_pet",
+      "origin": "codex",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-029",
+      "label": "Walk on the Wild Side · Episode One Preview",
+      "author": "BBC",
+      "url": "https://www.youtube.com/watch?v=q-TxebxUD54",
+      "origin": "codex",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-030",
+      "label": "uhhm what are they doing??",
+      "author": "r/cats",
+      "url": "https://www.reddit.com/r/cats/comments/1oane02/uhhm_what_are_they_doing/",
+      "origin": "codex",
+      "observed_on": "2026-12-06",
+      "verification": "public_text_description",
+      "joke_record_id": null
     }
   ],
   "comparisons": [
@@ -314,6 +524,265 @@
         4
       ],
       "total": 53
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-015",
+      "report_id": "S13",
+      "scores": [
+        25,
+        23,
+        11,
+        9,
+        10,
+        5
+      ],
+      "total": 83
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-016",
+      "report_id": "S14",
+      "scores": [
+        24,
+        20,
+        11,
+        8,
+        9,
+        5
+      ],
+      "total": 77
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-017",
+      "report_id": "S15",
+      "scores": [
+        23,
+        24,
+        11,
+        8,
+        10,
+        4
+      ],
+      "total": 80
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-018",
+      "report_id": "S16",
+      "scores": [
+        25,
+        20,
+        14,
+        9,
+        9,
+        4
+      ],
+      "total": 81
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-019",
+      "report_id": "S17",
+      "scores": [
+        15,
+        22,
+        14,
+        7,
+        8,
+        3
+      ],
+      "total": 69
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-020",
+      "report_id": "S18",
+      "scores": [
+        19,
+        23,
+        14,
+        10,
+        9,
+        5
+      ],
+      "total": 80
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-021",
+      "report_id": "S19",
+      "scores": null,
+      "total": null
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-022",
+      "report_id": "S20",
+      "scores": [
+        13,
+        15,
+        13,
+        7,
+        7,
+        4
+      ],
+      "total": 59
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-023",
+      "report_id": "S21",
+      "scores": [
+        24,
+        18,
+        13,
+        8,
+        8,
+        5
+      ],
+      "total": 76
+    },
+    {
+      "reference_id": "REF-014",
+      "candidate_id": "REF-024",
+      "report_id": "S22",
+      "scores": [
+        22,
+        17,
+        10,
+        7,
+        8,
+        5
+      ],
+      "total": 69
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-026",
+      "report_id": "S23",
+      "scores": [
+        24,
+        20,
+        10,
+        7,
+        8,
+        4
+      ],
+      "total": 73
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-027",
+      "report_id": "S24",
+      "scores": [
+        9,
+        22,
+        14,
+        7,
+        9,
+        3
+      ],
+      "total": 64
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-028",
+      "report_id": "S25",
+      "scores": null,
+      "total": null
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-029",
+      "report_id": "S26",
+      "scores": [
+        24,
+        18,
+        10,
+        7,
+        8,
+        4
+      ],
+      "total": 71
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-030",
+      "report_id": "S27",
+      "scores": null,
+      "total": null
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-013",
+      "report_id": "S28",
+      "scores": [
+        21,
+        17,
+        9,
+        6,
+        8,
+        4
+      ],
+      "total": 65
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-015",
+      "report_id": "S29",
+      "scores": [
+        25,
+        20,
+        10,
+        8,
+        9,
+        5
+      ],
+      "total": 77
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-016",
+      "report_id": "S30",
+      "scores": [
+        22,
+        18,
+        10,
+        8,
+        8,
+        5
+      ],
+      "total": 71
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-018",
+      "report_id": "S31",
+      "scores": [
+        22,
+        16,
+        12,
+        8,
+        9,
+        4
+      ],
+      "total": 71
+    },
+    {
+      "reference_id": "REF-025",
+      "candidate_id": "REF-014",
+      "report_id": "S32",
+      "scores": [
+        25,
+        18,
+        14,
+        11,
+        10,
+        4
+      ],
+      "total": 82
     }
   ],
   "inspiration_links": [
@@ -413,6 +882,176 @@
         "REF-001",
         "REF-007",
         "REF-008"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-01",
+      "sources": [
+        "REF-014",
+        "REF-020"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-02",
+      "sources": [
+        "REF-014",
+        "REF-015"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-03",
+      "sources": [
+        "REF-014",
+        "REF-017"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-04",
+      "sources": [
+        "REF-014",
+        "REF-018"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-05",
+      "sources": [
+        "REF-014",
+        "REF-020"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-06",
+      "sources": [
+        "REF-014",
+        "REF-019"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-07",
+      "sources": [
+        "REF-014",
+        "REF-022"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-08",
+      "sources": [
+        "REF-014",
+        "REF-023"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-09",
+      "sources": [
+        "REF-014",
+        "REF-016"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF014-10",
+      "sources": [
+        "REF-014",
+        "REF-015"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-01",
+      "sources": [
+        "REF-025"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-02",
+      "sources": [
+        "REF-025"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-03",
+      "sources": [
+        "REF-025"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-04",
+      "sources": [
+        "REF-025"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-05",
+      "sources": [
+        "REF-025"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-06",
+      "sources": [
+        "REF-025"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-07",
+      "sources": [
+        "REF-025"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-08",
+      "sources": [
+        "REF-025"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-09",
+      "sources": [
+        "REF-025"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF025-10",
+      "sources": [
+        "REF-025"
       ],
       "stage": "pitch",
       "episode_ids": []
