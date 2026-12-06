@@ -1,5 +1,9 @@
 # Tiến độ dự án
 
+## 06/12/2026 · Phase 4.1
+
+Đã xuất bản và kiểm tra trên trang kênh banner chỉ gồm biểu tượng và tên Mildly Ominous, theo yêu cầu giữ linh hoạt hướng nội dung. Đã tạo Mildly Ominous, xác minh handle và ID trong Studio, liên kết module local. Trạng thái từng thiết lập ở [báo cáo](channel/CHANNEL_SETUP_REPORT.md).
+
 ## 06/12/2026 · Khảo sát creator PlayThisAnimation
 
 Đã xác minh handle qua TikTok oEmbed và lưu [phân tích năm bài](research/references/PLAYTHISANIMATION.md) từ metadata và transcript công khai. Có hai cặp bài cùng ngày để so quy mô tiếp cận. Chưa xác định liên hệ với MP4 REF-025.

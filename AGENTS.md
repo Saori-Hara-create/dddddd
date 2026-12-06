@@ -28,6 +28,8 @@ Khi chủ dự án gửi URL hoặc file video để tham khảo nội dung, dù
 
 ## Quản lý kênh sau QA
 
+Phase 4.1 đã tạo kênh **Mildly Ominous** với handle **@MildlyOminous**, Channel ID `UC8AM-vFcgi7SMIQ_15Q2eMg`. Trước EP004, đối chiếu trạng thái thật trong channel/CHANNEL_SETUP_REPORT.md. Giữ ASSISTED và paused; xác thực OAuth cần phê duyệt riêng.
+
 Dùng youtube-channel-manager cho nhận diện, cấu hình, playlist và lịch nội dung; youtube-publisher cho metadata tiếng Anh, preflight, Private và lịch phát; youtube-analytics cho báo cáo và phản hồi. [Quyền vận hành](channel/PUBLISHING_RULES.md) và [module local](tools/youtube/README.md) áp dụng cho một Channel ID. Mặc định ASSISTED. Chủ dự án duyệt niche/tên/brand trước tạo kênh, duyệt xác thực và từng phạm vi ghi; chỉ chuyển SEMI_AUTONOMOUS hoặc AUTONOMOUS khi có ủy quyền. Google, xác minh tài khoản, quyền sở hữu và AdSense do chủ dự án kiểm soát.
 
 Sau public theo dõi ở 24h, 72h, 7d và 28d theo [chiến lược phản hồi](channel/CONTENT_STRATEGY.md). Đối chiếu cohort trước khi sửa chiến lược; lưu credential, sổ private và Analytics riêng ngoài Git. Trước commit chạy scanner trên Git index.

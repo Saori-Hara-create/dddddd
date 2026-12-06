@@ -1,5 +1,7 @@
 # Lộ trình YouTube Shorts
 
+**Phase 4.1** đã tạo kênh Mildly Ominous. Đã thiết lập nhận diện và mặc định tải lên trong [Studio](channel/CHANNEL_SETUP_REPORT.md). EP004 chờ brief sản xuất.
+
 **Mốc hiện tại · Phase 4, 05/12/2026.** Đã áp dụng quy trình nghiên cứu theo từng video vào [Gaming Comedy POC EP003](production/episodes/EP003/SELECTED_CONCEPT.md). Chủ dự án xem [bản dựng riêng](exports/EP003_gaming_poc.mp4) và có thể chọn hướng thử tiếp từ [Phase 3](research/content_directions/TOP_3_RECOMMENDATIONS.md).
 
 | Giai đoạn | Công việc | Kết quả |
