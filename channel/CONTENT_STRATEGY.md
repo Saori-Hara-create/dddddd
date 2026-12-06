@@ -1,0 +1,7 @@
+# Chiến lược nội dung và vòng phản hồi
+
+Giữ sáu hướng ứng viên. Khi lập tập, đi từ trend và reference tới pitch, sửa gag, script, storyboard, asset, dựng, QA và metadata. Khi phát hành, nối episode ID với video ID ở registry local. Theo dõi giờ xuất bản thực tế trong Studio, thời lượng, format, humor category, cơ chế, hook, giây reveal, phong cách hình, nguồn R/REF, giờ sản xuất và chi phí. Đăng ký mốc 24 giờ, 72 giờ, 7 ngày, 28 ngày từ giờ public thực tế.
+
+Ở mỗi mốc, lấy snapshot ngoài Git. Với mỗi nhóm cùng tuổi và gần thời lượng, ghi số video, trung vị, khoảng biến động, ngày dữ liệu cuối. Đọc engaged views và thời gian xem cùng retention tại hook/reveal; tách tỷ lệ xem lại, geography hay nguồn traffic khi đủ dữ liệu, tránh quy kết nguyên nhân từ tương quan. Nếu cần số liệu giờ đầu chính xác, chủ kênh đọc hoặc export Studio và ghi thời điểm. Các ngày Pacific trong API không tái tạo cửa sổ 24 giờ trượt.
+
+Ví dụ quyết định biên tập: nếu nhiều tập cùng format mất người xem trước reveal, thử rút ngắn một nhịp ở tập kế. Ghi giả thuyết và điều kiện bác bỏ trong hồ sơ tập. Gắn R/REF vào Joke Database và Reference Library nếu thực sự dùng, ghi nhận định định tính vào Humor Style Profile, điều chỉnh chiến lược và bước dựng nếu kết quả lặp lại. Số liệu, báo cáo tải về, bảng ghép theo quốc gia và dữ liệu chưa công khai ở ngoài Git. Một tập ít view hoặc một ngoại lệ viral chưa đủ cơ sở đổi niche.

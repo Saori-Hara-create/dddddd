@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "observed_on": "2026-12-05",
   "scope": "Dữ liệu tham khảo. Chỉ ý tưởng và kịch bản do dự án tự viết mới được xem xét đưa vào sản xuất sau phê duyệt.",
   "records": [
@@ -42,7 +42,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R01",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-13",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Absurd Humor",
+        "Visual Gags"
+      ],
+      "engagement_evidence": {
+        "views": 1629064,
+        "duration_seconds": 17
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 1629064,
+            "duration_seconds": 17
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R02",
@@ -85,7 +113,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R02",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-17",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Absurd Humor",
+        "Visual Gags"
+      ],
+      "engagement_evidence": {
+        "views": 3833100,
+        "duration_seconds": 22
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 3833100,
+            "duration_seconds": 22
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R03",
@@ -126,7 +182,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R03",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-25",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Absurd Humor",
+        "Irony"
+      ],
+      "engagement_evidence": {
+        "views": 0,
+        "duration_seconds": 10
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 0,
+            "duration_seconds": 10
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R04",
@@ -167,7 +251,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R04",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-27",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Situational Comedy",
+        "Visual Gags"
+      ],
+      "engagement_evidence": {
+        "views": 1402281,
+        "duration_seconds": 23
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 1402281,
+            "duration_seconds": 23
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R05",
@@ -208,7 +320,35 @@
       "use": "research_only",
       "window": "historical",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R05",
+      "discovered_at": "2026-12-05",
+      "published_at": "2015-07-21",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Meme Humor",
+        "Satire"
+      ],
+      "engagement_evidence": {
+        "views": 34637,
+        "duration_seconds": 20
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 34637,
+            "duration_seconds": 20
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R06",
@@ -251,7 +391,35 @@
       "use": "research_only",
       "window": "historical",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R06",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-09-04",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Horror Comedy",
+        "Unexpected Plot Twists"
+      ],
+      "engagement_evidence": {
+        "views": 46835,
+        "duration_seconds": 10
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 46835,
+            "duration_seconds": 10
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R07",
@@ -292,7 +460,35 @@
       "use": "research_only",
       "window": "historical",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R07",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-09-03",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Horror Comedy",
+        "Dark Humor"
+      ],
+      "engagement_evidence": {
+        "views": 399821,
+        "duration_seconds": 34
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 399821,
+            "duration_seconds": 34
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R08",
@@ -334,7 +530,35 @@
       "use": "research_only",
       "window": "31–90d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R08",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-09-13",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Horror Comedy",
+        "Relatable Humor"
+      ],
+      "engagement_evidence": {
+        "views": 26149,
+        "duration_seconds": 40
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 26149,
+            "duration_seconds": 40
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R09",
@@ -376,7 +600,51 @@
       "use": "research_only",
       "window": "7d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R09",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-12-03",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor",
+        "Visual Gags"
+      ],
+      "engagement_evidence": {
+        "views": 19672
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [
+        "EP003"
+      ],
+      "used_in_production": false,
+      "expiry_or_review_date": "2026-12-12",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 18813,
+            "duration_seconds": 29
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        },
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 19672
+          },
+          "verification": "Kiểm lại metadata watch công khai trong EP003, sau snapshot Phase 3."
+        }
+      ],
+      "episode_uses": [
+        {
+          "episode_id": "EP003",
+          "level": null,
+          "role": "comparison_only",
+          "source_media_used": false
+        }
+      ]
     },
     {
       "id": "R10",
@@ -417,7 +685,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R10",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-07",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor",
+        "Irony"
+      ],
+      "engagement_evidence": {
+        "views": 601039,
+        "duration_seconds": 36
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 601039,
+            "duration_seconds": 36
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R11",
@@ -458,7 +754,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R11",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-27",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor",
+        "Absurd Humor"
+      ],
+      "engagement_evidence": {
+        "views": 1335314,
+        "duration_seconds": 118
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 1335314,
+            "duration_seconds": 118
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R12",
@@ -500,7 +824,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R12",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-28",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor",
+        "Relatable Humor"
+      ],
+      "engagement_evidence": {
+        "views": 109267,
+        "duration_seconds": 19
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 109267,
+            "duration_seconds": 19
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R13",
@@ -542,7 +894,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R13",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-23",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor",
+        "Situational Comedy"
+      ],
+      "engagement_evidence": {
+        "views": 974278,
+        "duration_seconds": 55
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 974278,
+            "duration_seconds": 55
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R14",
@@ -584,7 +964,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R14",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-08",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Deadpan Humor",
+        "Relatable Humor"
+      ],
+      "engagement_evidence": {
+        "views": 6357295,
+        "duration_seconds": 63
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 6357295,
+            "duration_seconds": 63
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R15",
@@ -626,7 +1034,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R15",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-16",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Visual Gags",
+        "Situational Comedy"
+      ],
+      "engagement_evidence": {
+        "views": 1148508,
+        "duration_seconds": 17
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 1148508,
+            "duration_seconds": 17
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R16",
@@ -668,7 +1104,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R16",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-28",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Relatable Humor",
+        "Irony"
+      ],
+      "engagement_evidence": {
+        "views": 485333,
+        "duration_seconds": 23
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 485333,
+            "duration_seconds": 23
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R17",
@@ -709,7 +1173,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R17",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-26",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Relatable Humor",
+        "Situational Comedy"
+      ],
+      "engagement_evidence": {
+        "views": 197070,
+        "duration_seconds": 97
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 197070,
+            "duration_seconds": 97
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R18",
@@ -751,7 +1243,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R18",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-22",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Relatable Humor",
+        "Situational Comedy"
+      ],
+      "engagement_evidence": {
+        "views": 1845244,
+        "duration_seconds": 12
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 1845244,
+            "duration_seconds": 12
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R19",
@@ -793,7 +1313,51 @@
       "use": "research_only",
       "window": "7d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R19",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-29",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor",
+        "Irony"
+      ],
+      "engagement_evidence": {
+        "views": 196801
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [
+        "EP003"
+      ],
+      "used_in_production": false,
+      "expiry_or_review_date": "2026-12-12",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 193931,
+            "duration_seconds": 69
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        },
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 196801
+          },
+          "verification": "Kiểm lại metadata watch công khai trong EP003, sau snapshot Phase 3."
+        }
+      ],
+      "episode_uses": [
+        {
+          "episode_id": "EP003",
+          "level": null,
+          "role": "comparison_only",
+          "source_media_used": false
+        }
+      ]
     },
     {
       "id": "R20",
@@ -836,7 +1400,35 @@
       "use": "research_only",
       "window": "7d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R20",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-30",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Relatable Humor",
+        "Situational Comedy"
+      ],
+      "engagement_evidence": {
+        "views": 802965,
+        "duration_seconds": 17
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 802965,
+            "duration_seconds": 17
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R21",
@@ -877,7 +1469,35 @@
       "use": "research_only",
       "window": "7d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R21",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-12-03",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Relatable Humor",
+        "Situational Comedy"
+      ],
+      "engagement_evidence": {
+        "views": 237808,
+        "duration_seconds": 28
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 237808,
+            "duration_seconds": 28
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "id": "R22",
@@ -919,7 +1539,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R22",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-17",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Relatable Humor",
+        "Irony"
+      ],
+      "engagement_evidence": {
+        "views": 8049210,
+        "duration_seconds": 17
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views": 8049210,
+            "duration_seconds": 17
+          },
+          "verification": "metadata trực tiếp từ tab Shorts và trang video; diễn giải từ tựa/tiền đề, chưa kiểm frame cuối"
+        }
+      ]
     },
     {
       "label": "Kính xe có thuê bao",
@@ -963,7 +1611,35 @@
       "window": "7d",
       "date_type": "publication_utc",
       "metadata_url": "https://www.reddit.com/r/me_irl/comments/1y97fgp/me_irl/.json",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R23",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-30",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Satire",
+        "Relatable Humor"
+      ],
+      "engagement_evidence": {
+        "reddit_score": 44346,
+        "comments": 299
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score": 44346,
+            "comments": 299
+          },
+          "verification": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache."
+        }
+      ]
     },
     {
       "label": "Cãi nhau gặp vật thể vô lý",
@@ -1008,7 +1684,35 @@
       "window": "7d",
       "date_type": "publication_utc",
       "metadata_url": "https://www.reddit.com/r/me_irl/comments/1ya3tqc/me_irl/.json",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R24",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-12-01",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Absurd Humor",
+        "Situational Comedy"
+      ],
+      "engagement_evidence": {
+        "reddit_score": 23195,
+        "comments": 91
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score": 23195,
+            "comments": 91
+          },
+          "verification": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache."
+        }
+      ]
     },
     {
       "label": "Đồ chơi mua bằng tiền người lớn",
@@ -1051,7 +1755,35 @@
       "window": "7d",
       "date_type": "publication_utc",
       "metadata_url": "https://www.reddit.com/r/me_irl/comments/1y9yemf/me_irl/.json",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R25",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-12-01",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Irony",
+        "Relatable Humor"
+      ],
+      "engagement_evidence": {
+        "reddit_score": 17618,
+        "comments": 259
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score": 17618,
+            "comments": 259
+          },
+          "verification": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache."
+        }
+      ]
     },
     {
       "label": "Điện ảnh và câu trả lời thực dụng",
@@ -1095,7 +1827,35 @@
       "window": "7d",
       "date_type": "publication_utc",
       "metadata_url": "https://www.reddit.com/r/dankmemes/comments/1y9uptn/weird_how_every_movie_and_tv_cop_seem_to_gather/.json",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R26",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-12-01",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Anti-jokes",
+        "Deadpan Humor"
+      ],
+      "engagement_evidence": {
+        "reddit_score": 3350,
+        "comments": 140
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score": 3350,
+            "comments": 140
+          },
+          "verification": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache."
+        }
+      ]
     },
     {
       "label": "Giọt dầu trượt đi",
@@ -1139,7 +1899,35 @@
       "window": "7d",
       "date_type": "publication_utc",
       "metadata_url": "https://www.reddit.com/r/me_irl/comments/1y9gh9v/me_irl/.json",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R27",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-30",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Visual Gags",
+        "Absurd Humor"
+      ],
+      "engagement_evidence": {
+        "reddit_score": 12403,
+        "comments": 42
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score": 12403,
+            "comments": 42
+          },
+          "verification": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache."
+        }
+      ]
     },
     {
       "label": "Độ khó cảnh sát qua đời game",
@@ -1183,7 +1971,35 @@
       "window": "7d",
       "date_type": "publication_utc",
       "metadata_url": "https://www.reddit.com/r/memes/comments/1y9xujq/gigachad_patrol/.json",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R28",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-12-01",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor",
+        "Meme Humor"
+      ],
+      "engagement_evidence": {
+        "reddit_score": 14482,
+        "comments": 413
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score": 14482,
+            "comments": 413
+          },
+          "verification": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache."
+        }
+      ]
     },
     {
       "platform": "TikTok",
@@ -1224,7 +2040,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R29",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-13",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Deadpan Humor",
+        "Internet Humor"
+      ],
+      "engagement_evidence": {
+        "views_over": 36000000,
+        "window_days": 6
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views_over": 36000000,
+            "window_days": 6
+          },
+          "verification": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng."
+        }
+      ]
     },
     {
       "platform": "TikTok",
@@ -1265,7 +2109,35 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R30",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-21",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Dark Humor",
+        "Satire"
+      ],
+      "engagement_evidence": {
+        "views_over": 1600000,
+        "window_days": 2
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views_over": 1600000,
+            "window_days": 2
+          },
+          "verification": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng."
+        }
+      ]
     },
     {
       "platform": "TikTok",
@@ -1309,7 +2181,39 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R31",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-20",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Anti-jokes",
+        "Gaming Humor"
+      ],
+      "engagement_evidence": {
+        "views_over": 3900000,
+        "likes": 1100000,
+        "comments": 7700,
+        "window_days": 11
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views_over": 3900000,
+            "likes": 1100000,
+            "comments": 7700,
+            "window_days": 11
+          },
+          "verification": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng."
+        }
+      ]
     },
     {
       "platform": "X",
@@ -1348,7 +2252,36 @@
       "use": "research_only",
       "window": "8–30d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R32",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-22",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Meme Humor"
+      ],
+      "engagement_evidence": {
+        "likes_over": 164000,
+        "reposts_over": 23000,
+        "window_days": 7
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "likes_over": 164000,
+            "reposts_over": 23000,
+            "window_days": 7
+          },
+          "verification": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng."
+        }
+      ]
     },
     {
       "platform": "Instagram Reels",
@@ -1390,7 +2323,35 @@
       "use": "research_only",
       "window": "31–90d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R33",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-09-07",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Irony",
+        "Internet Humor"
+      ],
+      "engagement_evidence": {
+        "likes_over": 92000,
+        "window_days": 3
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "likes_over": 92000,
+            "window_days": 3
+          },
+          "verification": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng."
+        }
+      ]
     },
     {
       "platform": "X",
@@ -1432,7 +2393,35 @@
       "use": "research_only",
       "window": "7d",
       "date_type": "publication",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R34",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-30",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor",
+        "Deadpan Humor"
+      ],
+      "engagement_evidence": {
+        "views_approx": 104000,
+        "reported_in": "archive 01/12"
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "views_approx": 104000,
+            "reported_in": "archive 01/12"
+          },
+          "verification": "Nguồn thứ cấp ghi ngày và số tại thời điểm nêu; chưa tái đếm trên nền tảng."
+        }
+      ]
     },
     {
       "id": "R35",
@@ -1474,7 +2463,35 @@
       "metadata_url": "https://www.reddit.com/r/dndmemes/comments/1y7xmze/you_have_to_respect_the_audacity/.json",
       "verification_status": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache.",
       "window": "8–30d",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R35",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-11-28",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor",
+        "Irony"
+      ],
+      "engagement_evidence": {
+        "reddit_score": 250,
+        "comments": 47
+      },
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score": 250,
+            "comments": 47
+          },
+          "verification": "Trang bài đăng và metadata JSON công khai; score là điểm Reddit tại snapshot được cache."
+        }
+      ]
     },
     {
       "id": "R36",
@@ -1514,7 +2531,204 @@
         "N-D2"
       ],
       "use": "research_only",
-      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn."
+      "rights_clearance": "Không cấp quyền tái sử dụng nội dung nguồn.",
+      "trend_id": "T-R36",
+      "discovered_at": "2026-12-05",
+      "published_at": "2026-12-03",
+      "last_verified_at": "2026-12-05",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Satire",
+        "Sarcasm",
+        "Deadpan Humor"
+      ],
+      "engagement_evidence": null,
+      "adaptation_level": null,
+      "originality_notes": "Tư liệu nguồn. Xem đánh giá nguồn và liên kết pitch đã lưu.",
+      "related_episode_ids": [],
+      "used_in_production": false,
+      "expiry_or_review_date": null,
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": null,
+          "verification": "Đọc bài tác giả và ngày xuất bản; không thấy số tương tác."
+        }
+      ]
+    },
+    {
+      "id": "R37",
+      "trend_id": "T-R37",
+      "label": "Favorite RPG side quests",
+      "source_url": "https://www.reddit.com/r/rpg_gamers/comments/1y9qrm0/what_is_your_favorite_side_quest_from_any_rpg/",
+      "platform": "Reddit",
+      "publication_date": "2026-12-01",
+      "published_at": "2026-12-01",
+      "observation_date": "2026-12-05",
+      "discovered_at": "2026-12-05",
+      "last_verified_at": "2026-12-05",
+      "metrics": {
+        "reddit_score_indexed": 16
+      },
+      "engagement_evidence": {
+        "reddit_score_indexed": 16
+      },
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score_indexed": 16
+          },
+          "verification": "Chữ trong thread công khai qua web search; score của snapshot chỉ mục."
+        }
+      ],
+      "verification_status": "Chữ trong thread công khai qua web search; score của snapshot chỉ mục.",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor"
+      ],
+      "humor_categories": [
+        "Gaming Humor"
+      ],
+      "use": "research_only",
+      "adaptation_level": "L3",
+      "originality_notes": "Khán giả tranh luận ranh giới nhiệm vụ chính/phụ. EP003 dùng chó di chuyển bờ vực thay vì tái hiện ví dụ cộng đồng.",
+      "related_episode_ids": [
+        "EP003"
+      ],
+      "used_in_production": true,
+      "expiry_or_review_date": "2026-12-12",
+      "episode_uses": [
+        {
+          "episode_id": "EP003",
+          "level": "L3",
+          "role": "concept_inspiration",
+          "source_media_used": false
+        }
+      ],
+      "related_original_ids": [],
+      "mechanisms": [
+        "reversal",
+        "unexpected consequences"
+      ],
+      "context": "Khán giả tranh luận ranh giới nhiệm vụ chính/phụ.",
+      "rights_clearance": "Chỉ dùng cơ chế, không dùng media, trích dẫn hoặc IP."
+    },
+    {
+      "id": "R38",
+      "trend_id": "T-R38",
+      "label": "Side quests distract from the main story",
+      "source_url": "https://www.reddit.com/r/gamingsuggestions/comments/1y26n73/looking_for_a_game_where_the_side_quests_are_so/",
+      "platform": "Reddit",
+      "publication_date": "2026-11-21",
+      "published_at": "2026-11-21",
+      "observation_date": "2026-12-05",
+      "discovered_at": "2026-12-05",
+      "last_verified_at": "2026-12-05",
+      "metrics": {
+        "reddit_score_indexed": 101
+      },
+      "engagement_evidence": {
+        "reddit_score_indexed": 101
+      },
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score_indexed": 101
+          },
+          "verification": "Chữ trong thread công khai qua web search; score của snapshot chỉ mục."
+        }
+      ],
+      "verification_status": "Chữ trong thread công khai qua web search; score của snapshot chỉ mục.",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor"
+      ],
+      "humor_categories": [
+        "Gaming Humor"
+      ],
+      "use": "research_only",
+      "adaptation_level": "L3",
+      "originality_notes": "Việc khẩn cấp nhường chỗ cho một việc vặt. EP003 dùng chó di chuyển bờ vực thay vì tái hiện ví dụ cộng đồng.",
+      "related_episode_ids": [
+        "EP003"
+      ],
+      "used_in_production": true,
+      "expiry_or_review_date": "2026-12-12",
+      "episode_uses": [
+        {
+          "episode_id": "EP003",
+          "level": "L3",
+          "role": "concept_inspiration",
+          "source_media_used": false
+        }
+      ],
+      "related_original_ids": [],
+      "mechanisms": [
+        "reversal",
+        "unexpected consequences"
+      ],
+      "context": "Việc khẩn cấp nhường chỗ cho một việc vặt.",
+      "rights_clearance": "Chỉ dùng cơ chế, không dùng media, trích dẫn hoặc IP."
+    },
+    {
+      "id": "R39",
+      "trend_id": "T-R39",
+      "label": "Amusing side quests in games",
+      "source_url": "https://www.reddit.com/r/gaming/comments/1xxv1t8/what_are_some_examples_of_interestingamusing_side/",
+      "platform": "Reddit",
+      "publication_date": "2026-11-16",
+      "published_at": "2026-11-16",
+      "observation_date": "2026-12-05",
+      "discovered_at": "2026-12-05",
+      "last_verified_at": "2026-12-05",
+      "metrics": {
+        "reddit_score_indexed": 26
+      },
+      "engagement_evidence": {
+        "reddit_score_indexed": 26
+      },
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "evidence": {
+            "reddit_score_indexed": 26
+          },
+          "verification": "Chữ trong thread công khai qua web search; score của snapshot chỉ mục."
+        }
+      ],
+      "verification_status": "Chữ trong thread công khai qua web search; score của snapshot chỉ mục.",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Gaming Humor"
+      ],
+      "humor_categories": [
+        "Gaming Humor"
+      ],
+      "use": "research_only",
+      "adaptation_level": "L3",
+      "originality_notes": "Phần thưởng có thể vượt quy mô nhiệm vụ. EP003 dùng chó di chuyển bờ vực thay vì tái hiện ví dụ cộng đồng.",
+      "related_episode_ids": [
+        "EP003"
+      ],
+      "used_in_production": true,
+      "expiry_or_review_date": "2026-12-12",
+      "episode_uses": [
+        {
+          "episode_id": "EP003",
+          "level": "L3",
+          "role": "concept_inspiration",
+          "source_media_used": false
+        }
+      ],
+      "related_original_ids": [],
+      "mechanisms": [
+        "reversal",
+        "unexpected consequences"
+      ],
+      "context": "Phần thưởng có thể vượt quy mô nhiệm vụ.",
+      "rights_clearance": "Chỉ dùng cơ chế, không dùng media, trích dẫn hoặc IP."
     }
   ],
   "original_index": [
@@ -1865,5 +3079,6 @@
       "phase3_slot": "F5",
       "status": "original_pitch_pending_owner_review"
     }
-  ]
+  ],
+  "usage_semantics": "used_in_production đánh dấu cơ chế đã dùng trong một bản dựng. Từng episode_uses ghi mức L, vai trò và quyền. metrics gốc bất biến; engagement_evidence là snapshot mới nhất; observations là lịch sử nối thêm. null là chưa biết/chưa áp dụng."
 }

@@ -14,9 +14,23 @@ Các chất liệu có thể thử riêng gồm horror comedy, absurd humor, dar
 
 Tạm hoãn Last30days, dùng web research mặc định và tiếp tục dùng joke-engineering để sửa gag khi cần. Giữ Remotion POC và Python làm pipeline hiện hành. Remotion vẫn là ứng viên; so sánh bằng tổng giờ làm, công chỉnh sửa, chất lượng và khả năng bảo trì. Vòng chọn hướng này kết thúc tìm kiếm skill/công cụ tổng quát.
 
+## Phase 4 · Quy trình mặc định cho video mới
+
+Kích hoạt [trend-humor-research](.agents/skills/trend-humor-research/SKILL.md) **trước khi sáng tạo ý tưởng hoặc chọn kịch bản** mỗi khi được giao tìm ý tưởng video, viết kịch bản hài mới, tạo tập/Short tiếp theo hay sản xuất prototype mới (cả yêu cầu tiếng Việt và tiếng Anh). Kiểm tra web hiện tại dù đã có Joke Database; dùng dữ liệu dưới 24 giờ sau một lần tra mới. Chỉ sửa code, caption, animation hay render lại tập hiện có thì bỏ bước nghiên cứu.
+
+Từ brief đến đầu ra đã được giao: tra nguồn công khai → lọc và phân tích cơ chế → ít nhất năm ứng viên → sửa gag khi phù hợp → chọn concept → soát nguyên bản và quyền → script → storyboard → asset → dựng → render → QA → cập nhật DB theo hướng dẫn skill. Khi được giao sản xuất, tự đi tiếp trong phạm vi đó. Khi tín hiệu yếu, ghi giới hạn và dùng cơ chế evergreen hoặc concept gốc. Không cần duyệt từng bước nhỏ. Chủ dự án quyết định niche, ngân sách và xuất bản.
+
 ## Tư liệu humor
 
+Khi chủ dự án gửi URL hoặc file video để tham khảo nội dung, dùng trend-humor-research theo nhánh reference. Xem video và ghi bằng chứng theo mốc thời gian, tra nội dung và creator có cùng cơ chế, cập nhật [Reference Library](research/references/REFERENCE_LIBRARY.json) và [hồ sơ phong cách](research/references/HUMOR_STYLE_PROFILE.md), phát triển pitch biến tấu. Nếu chưa xác định được nội dung qua nguồn công khai, yêu cầu MP4. Khi làm tập sau, đối chiếu các reference đã xác minh với brief và lưu ID của những nguồn thực sự dùng. Một reference không quyết định niche.
+
 [Bản ghi R](research/humor/JOKE_DATABASE.json) chỉ dùng nghiên cứu. Nhánh N là pitch gốc liên kết vị trí A–F, cần chủ dự án duyệt trước sản xuất. Khi đã sản xuất chính thức, dùng [quy trình cập nhật hằng tuần](research/humor/SOURCES.md); tách ngày đăng, kỳ đo và repost khỏi trend mới.
+
+## Quản lý kênh sau QA
+
+Dùng youtube-channel-manager cho nhận diện, cấu hình, playlist và lịch nội dung; youtube-publisher cho metadata tiếng Anh, preflight, Private và lịch phát; youtube-analytics cho báo cáo và phản hồi. [Quyền vận hành](channel/PUBLISHING_RULES.md) và [module local](tools/youtube/README.md) áp dụng cho một Channel ID. Mặc định ASSISTED. Chủ dự án duyệt niche/tên/brand trước tạo kênh, duyệt xác thực và từng phạm vi ghi; chỉ chuyển SEMI_AUTONOMOUS hoặc AUTONOMOUS khi có ủy quyền. Google, xác minh tài khoản, quyền sở hữu và AdSense do chủ dự án kiểm soát.
+
+Sau public theo dõi ở 24h, 72h, 7d và 28d theo [chiến lược phản hồi](channel/CONTENT_STRATEGY.md). Đối chiếu cohort trước khi sửa chiến lược; lưu credential, sổ private và Analytics riêng ngoài Git. Trước commit chạy scanner trên Git index.
 
 ## Nguồn lực
 

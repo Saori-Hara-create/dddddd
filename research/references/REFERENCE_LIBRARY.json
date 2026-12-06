@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "joke_database": "../humor/JOKE_DATABASE.json",
+  "records": [
+    {
+      "id": "REF-001",
+      "origin": "owner",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reels/Dgf-wgiO7k7/",
+      "observed_on": "2026-12-06",
+      "published_on": "2026-12-03",
+      "verification": "visual_playback",
+      "audio_verified": false,
+      "duration_seconds": 13.396461,
+      "joke_record_id": null
+    },
+    {
+      "id": "REF-002",
+      "origin": "codex",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/oscar_beingoscar/reel/Dgkmt2Nxss_/",
+      "joke_record_id": null,
+      "label": "Oscar chơi golf",
+      "date_as_reported": "05/12/2026",
+      "observed_on": "2026-12-06",
+      "verification_note": "Trang và khung sân golf. Caption báo cú đánh có kết quả ngoài dự định; chưa kiểm chuyển động kết."
+    },
+    {
+      "id": "REF-003",
+      "origin": "codex",
+      "platform": "TikTok qua KYM",
+      "url": "https://knowyourmeme.com/memes/three-kittens-dancing-the-dark-triad",
+      "joke_record_id": null,
+      "label": "Three Kittens Dancing",
+      "date_as_reported": "28/06/2026",
+      "observed_on": "2026-12-06",
+      "verification_note": "KYM ghi tác giả @meowtakeover và mô tả cụ thể đoạn nhảy."
+    },
+    {
+      "id": "REF-004",
+      "origin": "codex",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=Pb61IZtgcUs",
+      "joke_record_id": null,
+      "label": "Hidden Patterns Inside Fruit",
+      "date_as_reported": "16/05/2021",
+      "observed_on": "2026-12-06",
+      "verification_note": "Mô tả tác giả về cắt quả bằng stop motion."
+    },
+    {
+      "id": "REF-005",
+      "origin": "codex",
+      "platform": "Reddit · r/Unexpected",
+      "url": "https://www.reddit.com/r/Unexpected/comments/fjzr49",
+      "joke_record_id": null,
+      "label": "The details, people, the details",
+      "date_as_reported": "17/03/2020",
+      "observed_on": "2026-12-06",
+      "verification_note": "Thảo luận mô tả căn phòng thu nhỏ sau ổ điện."
+    },
+    {
+      "id": "REF-006",
+      "origin": "codex",
+      "platform": "Reddit · r/Unexpected",
+      "url": "https://www.reddit.com/r/Unexpected/comments/f4b7q0",
+      "joke_record_id": null,
+      "label": "If you don’t stop and look around…",
+      "date_as_reported": "15/02/2020",
+      "observed_on": "2026-12-06",
+      "verification_note": "Có lời giải do người đăng cung cấp."
+    },
+    {
+      "id": "REF-007",
+      "origin": "codex",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=J---aiyznGQ",
+      "joke_record_id": null,
+      "label": "Keyboard Cat",
+      "date_as_reported": "07/06/2007",
+      "observed_on": "2026-12-06",
+      "verification_note": "Clip gốc và tư liệu KYM về cách tạo ảo giác đánh đàn."
+    },
+    {
+      "id": "REF-008",
+      "origin": "codex",
+      "platform": "TikTok qua KYM",
+      "url": "https://www.tiktok.com/embed/v2/6815799252447399173",
+      "joke_record_id": null,
+      "label": "CatJAM của micklagi",
+      "date_as_reported": "15/04/2020",
+      "observed_on": "2026-12-06",
+      "verification_note": "KYM xác định bài gốc, người đăng và động tác gật đầu."
+    },
+    {
+      "id": "REF-009",
+      "origin": "codex",
+      "platform": "X/Twitter qua KYM",
+      "url": "https://twitter.com/CatVibesTo/status/1317517632547872768",
+      "joke_record_id": null,
+      "label": "Cat Vibes To · GTA IV Theme",
+      "date_as_reported": "17/10/2020",
+      "observed_on": "2026-12-06",
+      "verification_note": "Bài nhúng có ngày trong KYM. Biến thể của CatJAM."
+    },
+    {
+      "id": "REF-010",
+      "origin": "codex",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=4dDUWRWqcIo",
+      "joke_record_id": null,
+      "label": "Dancing Toothless trong Dragon Recap",
+      "date_as_reported": "09/12/2023",
+      "observed_on": "2026-12-06",
+      "verification_note": "KYM đặt cảnh khoảng 1:30 và mô tả cú búng tay."
+    },
+    {
+      "id": "REF-011",
+      "origin": "codex",
+      "platform": "YouTube · phim ngắn",
+      "url": "https://www.youtube.com/watch?v=dNJdJIwCF_Y",
+      "joke_record_id": null,
+      "label": "Fresh Guacamole",
+      "date_as_reported": "03/2012 (công chiếu)",
+      "observed_on": "2026-12-06",
+      "verification_note": "Trang phim và kênh PES xác nhận phim stop motion nấu ăn."
+    },
+    {
+      "id": "REF-012",
+      "origin": "codex",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=6e2Jqr66Jq4",
+      "joke_record_id": null,
+      "label": "Magically Turning Into Random Objects",
+      "date_as_reported": "13/07/2021",
+      "observed_on": "2026-12-06",
+      "verification_note": "Trang của tác giả xác nhận chuỗi biến vật bằng VFX."
+    },
+    {
+      "id": "REF-013",
+      "origin": "codex",
+      "platform": "YouTube Shorts",
+      "joke_record_id": "R02",
+      "label": "Wombat hình khối",
+      "date_as_reported": "17/11/2026",
+      "observed_on": "2026-12-06",
+      "verification_note": "Trang Shorts và bản ghi R02. Chưa kiểm điểm rơi cuối."
+    }
+  ],
+  "comparisons": [
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-002",
+      "report_id": "S01",
+      "scores": [
+        25,
+        16,
+        12,
+        6,
+        9,
+        2
+      ],
+      "total": 70
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-003",
+      "report_id": "S02",
+      "scores": [
+        29,
+        20,
+        13,
+        12,
+        10,
+        2
+      ],
+      "total": 86
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-004",
+      "report_id": "S03",
+      "scores": [
+        16,
+        21,
+        14,
+        10,
+        8,
+        4
+      ],
+      "total": 73
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-005",
+      "report_id": "S04",
+      "scores": [
+        21,
+        23,
+        14,
+        7,
+        8,
+        5
+      ],
+      "total": 78
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-006",
+      "report_id": "S05",
+      "scores": [
+        17,
+        21,
+        14,
+        8,
+        8,
+        5
+      ],
+      "total": 73
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-007",
+      "report_id": "S06",
+      "scores": [
+        26,
+        16,
+        12,
+        10,
+        9,
+        4
+      ],
+      "total": 77
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-008",
+      "report_id": "S07",
+      "scores": [
+        25,
+        14,
+        10,
+        12,
+        9,
+        5
+      ],
+      "total": 75
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-009",
+      "report_id": "S08",
+      "scores": [
+        20,
+        12,
+        9,
+        10,
+        7,
+        4
+      ],
+      "total": 62
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-010",
+      "report_id": "S09",
+      "scores": [
+        24,
+        19,
+        11,
+        12,
+        8,
+        3
+      ],
+      "total": 77
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-011",
+      "report_id": "S10",
+      "scores": [
+        19,
+        19,
+        13,
+        10,
+        8,
+        4
+      ],
+      "total": 73
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-012",
+      "report_id": "S11",
+      "scores": [
+        18,
+        17,
+        12,
+        10,
+        8,
+        4
+      ],
+      "total": 69
+    },
+    {
+      "reference_id": "REF-001",
+      "candidate_id": "REF-013",
+      "report_id": "S12",
+      "scores": [
+        16,
+        12,
+        8,
+        5,
+        8,
+        4
+      ],
+      "total": 53
+    }
+  ],
+  "inspiration_links": [
+    {
+      "concept_id": "A-REF001-01",
+      "sources": [
+        "REF-001",
+        "REF-005",
+        "REF-012"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF001-02",
+      "sources": [
+        "REF-001",
+        "REF-005",
+        "REF-006"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF001-03",
+      "sources": [
+        "REF-001",
+        "REF-010",
+        "REF-012"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF001-04",
+      "sources": [
+        "REF-001",
+        "REF-007",
+        "REF-010"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF001-05",
+      "sources": [
+        "REF-001",
+        "REF-007",
+        "REF-008"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF001-06",
+      "sources": [
+        "REF-001",
+        "REF-004",
+        "REF-005"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF001-07",
+      "sources": [
+        "REF-001",
+        "REF-011",
+        "REF-012"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF001-08",
+      "sources": [
+        "REF-001",
+        "REF-006",
+        "REF-010"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF001-09",
+      "sources": [
+        "REF-001",
+        "REF-005",
+        "REF-011"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    },
+    {
+      "concept_id": "A-REF001-10",
+      "sources": [
+        "REF-001",
+        "REF-007",
+        "REF-008"
+      ],
+      "stage": "pitch",
+      "episode_ids": []
+    }
+  ]
+}

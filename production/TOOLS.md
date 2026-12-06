@@ -1,5 +1,7 @@
 # Kiểm tra công cụ · 04/12/2026
 
+Ngày 06/12 bổ sung [CLI quản lý một kênh](../tools/youtube/README.md) tách khỏi pipeline dựng. Python 3.14 chạy mock; SDK Google và backend Windows Vault đã import trong venv riêng. [Kiểm toán API và lịch](../research/youtube/YOUTUBE_API_AUDIT.md).
+
 | Công cụ | Kiểm tra | Dùng cho prototype |
 |---|---|---|
 | Python 3.14 trên Windows | Đã chạy qua py.exe. | Chuẩn bị tài sản và dựng hai bản riêng lẻ. |

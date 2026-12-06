@@ -1,0 +1,11 @@
+# Creator đáng đối chiếu
+
+| Creator · nền tảng | Ví dụ tiêu biểu | Phong cách, format thường gặp | Độ phù hợp và bài học 0 đồng |
+|---|---|---|---|
+| [Oscar Things](https://www.instagram.com/oscar_beingoscar/) · Instagram | [Reel chủ dự án gửi](https://www.instagram.com/reels/Dgf-wgiO7k7/), [golf](https://www.instagram.com/oscar_beingoscar/reel/Dgkmt2Nxss_/) | Thú được nhân hóa trong tình huống người thật, bố cục dọc, chất ảnh gần đời thường. | Cao về dựng kỳ vọng. Dùng POV tự quay và một động tác đạo cụ tự tạo, tránh hình mèo và vũ đạo riêng. |
+| [Kevin Parry](https://www.youtube.com/@kevinbparry) · YouTube | [Hidden Patterns Inside Fruit](https://www.youtube.com/watch?v=Pb61IZtgcUs), [biến thành vật](https://www.youtube.com/watch?v=6e2Jqr66Jq4) | Stop motion và ảo giác thị giác, nối hành động qua điểm cắt. | Cao về công đoạn. Cố định điện thoại, đánh dấu vị trí ngón tay và chỉ thay một vật mỗi lần cắt. |
+| [PES](https://www.youtube.com/channel/UCXN7NMwjjQpBHxzMwOPYzjQ) · YouTube | [Fresh Guacamole](https://www.youtube.com/watch?v=dNJdJIwCF_Y), Western Spaghetti (trên cùng kênh) | Stop motion biến công dụng đồ vật, mô phỏng thao tác quen bằng chất liệu bất ngờ. | Cao về thiết kế gag, công hoạt họa có thể lớn. Thử đúng một lần thay vật với giấy và một âm foley tự thu. |
+| [Cas van de Pol](https://www.youtube.com/channel/UCr1fdFXztwacnJ206hMgG7w) · YouTube | [Dragon Recap, đoạn nhảy khoảng 1:30](https://www.youtube.com/watch?v=4dDUWRWqcIo) | Parody hoạt hình, rút gọn tình huống quen đến một cử động phi lý. | Vừa. Học khoảng dừng sau tín hiệu kích hoạt; dùng con rối và động tác riêng, tránh nhạc game và nhân vật phim. |
+| [@meowtakeover](https://www.tiktok.com/@meowtakeover) · TikTok | [Hồ sơ KYM dẫn clip bộ ba tháng 6](https://knowyourmeme.com/memes/three-kittens-dancing-the-dark-triad) | Mẫu kiểm qua nguồn thứ cấp: nhân hóa bằng chuyển động tập thể, tạo hình mèo AI. Chưa kiểm được tần suất hoặc toàn bộ feed. | Cao ở nhịp nhóm, thấp nếu đòi hình thú chân thực. Có thể cho ba vật chuyển động lệch nhau đúng một nhịp bằng ảnh tĩnh tự chụp. |
+
+Ba creator đầu phù hợp để tách bài học về cách giấu, cách hé và cách tạo kết quả bất ngờ. Hai creator sau chủ yếu giúp nghiên cứu **hành động sau reveal**.

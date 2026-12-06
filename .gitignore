@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+client_secret*.json
+credentials*.json
+token*.json
+*refresh_token*
+*.pem
+*.p12
+channel/CHANNEL_CONFIG.json
+channel/private/
+.youtube-local/
+*.sqlite*
+analytics_private/
+oauth*.json

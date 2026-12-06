@@ -1,5 +1,19 @@
 # Tiến độ dự án
 
+## 06/12/2026 · Quản lý một kênh sau QA
+
+Đã bổ sung ba skill, CLI Python theo nguyên tắc dry-run, [hồ sơ kênh](channel/CHANNEL_PROFILE.md), avatar/banner mẫu, lịch đề xuất, tách sổ private và dữ liệu Analytics khỏi Git. Đã [kiểm thử mock](research/youtube/AUTOMATION_TEST_REPORT.md) và kiểm API theo [nguồn Google](research/youtube/YOUTUBE_API_AUDIT.md). Cấu hình mẫu ASSISTED, paused, giới hạn 0 lượt phát/ngày. Chi phí bổ sung 0 VNĐ. Bước cần chủ dự án quyết định là niche/tên/nhận diện; OAuth và một lần thử Private cần phê duyệt riêng. Chưa thực hiện thao tác kênh thật.
+
+## 06/12/2026 · Khám phá từ video chủ dự án cung cấp
+
+Đã xem hình Reel REF-001, đối chiếu bài đơn, ghi mốc diễn biến của clip 13,4 giây. Nhạc và hiệu ứng âm thanh chưa xác minh. Đã lưu [12 bài đối chiếu](research/references/SIMILAR_CONTENT.md), [5 creator](research/references/CREATOR_DISCOVERY.md) và [10 pitch gốc](research/references/ADAPTATION_IDEAS.md). Nhánh tham khảo của trend-humor-research và AGENTS.md đã trỏ đến thư viện nhiều nguồn, có liên kết R02 của Joke Database. Các pitch đang chờ chủ dự án đánh giá.
+
+## 05/12/2026 · Phase 4 — tích hợp nghiên cứu theo video
+
+- Skill repo trend-humor-research qua quick_validate; Codex app-server skills/list forceReload cho scope repo, enabled true. Python mặc định thiếu PyYAML; bộ kiểm dùng PyYAML 6.0.3 trong TEMP. Thử nhiệm vụ Gaming Comedy trong chat này; chưa kiểm hành vi tự chọn trong một chat mới độc lập.
+- Đã kiểm 5 nguồn Reddit/YouTube; TikTok trả robots.txt. Đã lưu [shortlist](production/episodes/EP003/TREND_RESEARCH.md), [năm ứng viên](production/episodes/EP003/IDEA_CANDIDATES.md), script và kiểm quyền. “Fetch the Castle” dùng cơ chế evergreen L3, chưa có chuỗi chứng minh trend tăng tốc.
+- Đã dựng [EP003](exports/EP003_gaming_poc.mp4) bằng Python/Pillow/FFmpeg. Giải mã đủ 480 frame, H.264 1080 × 1920, 24 fps, 20 s, AAC mono, đỉnh −14,4 dB. Đã kiểm ảnh lấy mẫu; chưa đo phản hồi người xem. DB 1.1 giữ các trường gốc của 36 bản ghi, thêm R37–R39 và hai snapshot cho R09/R19. Chi phí bổ sung 0 VNĐ. Bản dựng ở máy để chủ dự án duyệt.
+
 ## 05/12/2026 · Phase 3 — bổ sung nghiên cứu humor
 
 Đã lưu 36 mẫu tham khảo, gồm 22 YouTube Shorts, 7 bài Reddit và 7 quan sát còn lại từ các nền tảng/cộng đồng khác. Phân biệt bài mới, repost, snapshot và phán đoán biên tập. [Nguồn và quy trình tuần](research/humor/SOURCES.md). Đã phát triển [30 pitch gốc](research/humor/ORIGINAL_IDEAS.md) như nhánh thay thế có ID, sửa 30 ý tưởng hiện có và chỉnh sáu kịch bản. Giữ thứ tự đề xuất, ngân sách bổ sung 0 VNĐ. Chờ chủ dự án đánh giá; chưa sản xuất.
