@@ -103,3 +103,6 @@ Chủ dự án đã chọn YouTube Shorts giải trí tiếng Anh, faceless, d�
 - Hai kênh mới đạt ngưỡng tăng nhanh của báo cáo là Lullorin và Domain Films A.I. Dữ liệu công khai chưa cho biết quốc gia người xem, doanh thu hoặc retention.
 - Đã lưu [phân tích nhu cầu, chi phí, chính sách và thư viện 100 ý tưởng](research/MARKET_RESEARCH.md) và [bảng điểm](research/NICHE_COMPARISON.md). Danh sách rút gọn gồm Horror Storytelling 85/100, Mythology & Dark Fantasy 80/100, What If 78/100. Gaming & Lore đạt 68 và AI Animation đạt 61.
 - Mốc tiếp theo là trao đổi với chủ dự án về ba hướng, số giờ có thể dành mỗi tuần và loại công việc muốn duy trì. Quyết định niche còn mở. Chi phí và thời gian là dự toán. Chưa tạo kênh, mua công cụ hoặc viết mã tự động hóa.
+
+## 07/12/2026 · Phase 5
+Đã dựng và rà nội bộ EP004, *My First Standing Ovation*, 18 giây, 1080 × 1920, 24 fps, 0 VNĐ bổ sung. Có 15 pitch, ba hướng thử và một MP4 local. Đã sửa khoảng cách đàn bướm với biển EXIT và rút 1 giây cuối sau lần rà đầu. Chờ chủ dự án xem hình và nghe âm thực tế. [Bản dựng](exports/EP004_final.mp4) · [QA và giới hạn](production/episodes/EP004/QA_REPORT.md)

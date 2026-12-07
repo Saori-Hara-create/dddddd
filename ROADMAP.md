@@ -16,3 +16,8 @@
 | 5 · Tối ưu | Cân nhắc Python/FFmpeg cho phụ đề, cân âm, xuất bản nháp và kiểm định dạng khi đã nhận diện nút thắt. | Đo chênh lệch thời gian và nghe/xem kiểm tra tập đã dựng. |
 
 Khảo sát [năm niche video dài](research/MARKET_RESEARCH.md) thuộc giai đoạn trước. Các mức chi và bảng xếp hạng của khảo sát đó chỉ áp dụng cho giả định video ngang tám phút.
+
+## Phase 5 · Duyệt EP004
+- [x] Nghiên cứu trực tiếp, chọn một pitch mỗi hướng A/B/C, dựng và rà bản local hướng A.
+- [ ] Chủ dự án xem EP004, đánh giá nhịp cuối, khả năng hiểu khi tắt âm và chất âm loa điện thoại.
+- [ ] Sau phê duyệt riêng, chọn thử B1, C1 hoặc thử upload Private. Giữ các hướng còn lại ở dạng ứng viên.

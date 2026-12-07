@@ -1055,6 +1055,23 @@
       ],
       "stage": "pitch",
       "episode_ids": []
+    },
+    {
+      "concept_id": "N-EP004",
+      "sources": [
+        "REF-025"
+      ],
+      "creator_profiles": [
+        "CREATOR-001"
+      ],
+      "joke_record_ids": [
+        "R40"
+      ],
+      "stage": "rendered_local",
+      "episode_ids": [
+        "EP004"
+      ],
+      "source_media_used": false
     }
   ]
 }

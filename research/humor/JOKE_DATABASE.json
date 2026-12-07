@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "observed_on": "2026-12-05",
+  "observed_on": "2026-12-07",
   "scope": "Dữ liệu tham khảo. Chỉ ý tưởng và kịch bản do dự án tự viết mới được xem xét đưa vào sản xuất sau phê duyệt.",
   "records": [
     {
@@ -2729,6 +2729,72 @@
       ],
       "context": "Phần thưởng có thể vượt quy mô nhiệm vụ.",
       "rights_clearance": "Chỉ dùng cơ chế, không dùng media, trích dẫn hoặc IP."
+    },
+    {
+      "id": "R40",
+      "trend_id": "T-R40",
+      "label": "Moths drawn to lamps",
+      "source_url": "https://www.reddit.com/r/furry_irl/comments/1w72img/furry_irl/",
+      "platform": "Reddit",
+      "publication_date": "2026-09-04",
+      "published_at": "2026-09-04",
+      "observation_date": "2026-12-07",
+      "discovered_at": "2026-12-07",
+      "last_verified_at": "2026-12-07",
+      "metrics": {
+        "reddit_post_score_indexed": 95,
+        "reddit_reply_score_indexed": 5
+      },
+      "engagement_evidence": {
+        "reddit_post_score_indexed": 95,
+        "reddit_reply_score_indexed": 5
+      },
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "evidence": {
+            "reddit_post_score_indexed": 95,
+            "reddit_reply_score_indexed": 5
+          },
+          "verification": "Snapshot chỉ mục Reddit."
+        }
+      ],
+      "verification_status": "public_search_snapshot",
+      "trend_status": "evergreen",
+      "humor_category": [
+        "Absurd Humor",
+        "Visual Gag"
+      ],
+      "humor_categories": [
+        "Absurd Humor",
+        "Visual Gag"
+      ],
+      "use": "research_only",
+      "adaptation_level": "L3",
+      "originality_notes": "EP004 turns attraction to light into a mistaken ovation and a bow by the exit sign.",
+      "related_episode_ids": [
+        "EP004"
+      ],
+      "used_in_production": true,
+      "expiry_or_review_date": null,
+      "episode_uses": [
+        {
+          "episode_id": "EP004",
+          "level": "L3",
+          "role": "concept_inspiration",
+          "source_media_used": false
+        }
+      ],
+      "related_original_ids": [
+        "N-EP004"
+      ],
+      "mechanisms": [
+        "misdirection",
+        "reversal",
+        "visual callback"
+      ],
+      "context": "Moth/light association; no source dialogue or media in export.",
+      "rights_clearance": "Chỉ dùng cơ chế, không dùng media, trích dẫn hoặc IP."
     }
   ],
   "original_index": [
@@ -3078,6 +3144,15 @@
       "canonical_file": "ORIGINAL_IDEAS.md",
       "phase3_slot": "F5",
       "status": "original_pitch_pending_owner_review"
+    },
+    {
+      "id": "N-EP004",
+      "title": "My First Standing Ovation",
+      "reference_ids": [
+        "R40"
+      ],
+      "canonical_file": "../../production/episodes/EP004/SELECTED_CONCEPT.md",
+      "status": "rendered_local_pending_owner_review"
     }
   ],
   "usage_semantics": "used_in_production đánh dấu cơ chế đã dùng trong một bản dựng. Từng episode_uses ghi mức L, vai trò và quyền. metrics gốc bất biến; engagement_evidence là snapshot mới nhất; observations là lịch sử nối thêm. null là chưa biết/chưa áp dụng."

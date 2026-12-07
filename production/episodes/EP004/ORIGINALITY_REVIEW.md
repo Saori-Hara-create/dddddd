@@ -1,0 +1,4 @@
+# Rà nguyên bản và quyền
+S1–S3 dùng một liên tưởng có trước về bướm bị hút bởi đèn. S3 đặt gag trong cửa hàng, có đối thoại và chơi chữ. EP004 chuyển sang buổi diễn đầu tiên, đặt diva vào thế nhận nhầm tràng vỗ tay, biến đèn EXIT thành diễn viên dự bị. Điểm chốt nằm ở động tác cúi chào lặp lại. S4 và REF-025 gợi cách dùng phản ứng tập thể. Không mượn mèo, khung hình, câu thoại, logo, đoạn nhạc hay mẫu chuyển động từ clip.
+
+Sân khấu, dáng cánh, họa tiết, biển, tiếng động và giai điệu được tạo cho EP004 bằng source đi kèm. Tiếng vỗ tay là noise tổng hợp. Không có voice clone, bản ghi nhạc, sample hay biểu diễn bên ngoài cần giấy phép. Chữ Georgia Bold và Bahnschrift raster từ Windows, không phân phối font. Xem [điều kiện cho đầu ra hình ảnh](https://learn.microsoft.com/en-us/typography/fonts/font-faq). Mức rà này đối chiếu các nguồn đã dùng và kho nội bộ, không chứng minh chưa từng có ai nghĩ đến tình huống tương tự.
