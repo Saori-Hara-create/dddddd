@@ -8,15 +8,20 @@ SCOPES = {"read": ["youtube.readonly"], "analytics": ["youtube.readonly", "yt-an
           "upload": ["youtube.readonly", "youtube.upload"], "schedule": ["youtube.force-ssl"]}
 
 
+class ReauthorizationRequired(ValueError):
+    """Safe message for the owner; never include Google's raw response."""
+
+
 def credentials(profile, cid, *, interactive=False, client=None):
+    from google.auth.exceptions import RefreshError
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from google_auth_oauthlib.flow import InstalledAppFlow
     from keyring.backends.Windows import WinVaultKeyring
 
     vault = WinVaultKeyring()
-    service, scopes = "MMO-YouTube/" + cid, [BASE + s for s in SCOPES[profile]]
-    raw = vault.get_password(service, profile)
+    vault_name, scopes = "MMO-YouTube/" + cid, [BASE + s for s in SCOPES[profile]]
+    raw = vault.get_password(vault_name, profile)
     if interactive:
         path = Path(client).resolve(strict=True)
         if path.is_relative_to(ROOT):
@@ -33,7 +38,15 @@ def credentials(profile, cid, *, interactive=False, client=None):
             raise ValueError("Unexpected stored scopes")
         cred = Credentials.from_authorized_user_info(stored, scopes)
         if not cred.valid:
-            cred.refresh(Request())
+            try:
+                cred.refresh(Request())
+            except RefreshError as exc:
+                if any(isinstance(arg, dict) and arg.get("error") == "invalid_grant"
+                       for arg in exc.args):
+                    raise ReauthorizationRequired(
+                        f"Reauthorize profile {profile} with auth --profile {profile} --client <local-json>"
+                    ) from None
+                raise
     else:
         raise ValueError("Owner authorization required")
     if cred.granted_scopes is not None and set(cred.granted_scopes) != set(scopes):
@@ -46,7 +59,7 @@ def credentials(profile, cid, *, interactive=False, client=None):
     stored = json.loads(cred.to_json())
     for key in ("token", "expiry", "id_token"):
         stored.pop(key, None)
-    vault.set_password(service, profile, json.dumps(stored))
+    vault.set_password(vault_name, profile, json.dumps(stored))
     return cred
 
 
@@ -72,8 +85,9 @@ def revoke(profile, cid):
         vault.delete_password(name, profile)
 
 
-def verify(yt, cid):
-    items = yt.channels().list(part="id,snippet", mine=True).execute()["items"]
+def verify(yt, cid, *, details=False):
+    parts = "id,snippet,contentDetails,statistics" if details else "id,snippet"
+    items = yt.channels().list(part=parts, mine=True).execute()["items"]
     if len(items) != 1 or items[0]["id"] != cid:
         raise ValueError("Authorized channel does not match")
     return items[0]

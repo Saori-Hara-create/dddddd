@@ -1,5 +1,7 @@
 # Kênh YouTube Shorts giải trí quốc tế
 
+Khi tích hợp publisher, kiểm Channel ID bằng chính grant upload trước khi lưu. Mọi insert phải ghi rõ private và có duyệt fingerprint của chủ kênh. Việc cấp OAuth không thay thế phê duyệt phát hành.
+
 Định vị do chủ dự án chọn: **Short-form entertainment with weird, funny, creepy and unexpected stories.** Làm YouTube Shorts faceless, tiếng Anh, khung dọc 9:16, dài 15–60 giây. Giao tiếp, nghiên cứu và ghi tiến độ bằng tiếng Việt. Mọi lời thoại, chữ trên hình, phụ đề, tiêu đề và mô tả cho khán giả đều bằng tiếng Anh.
 
 ## Phạm vi sáng tạo

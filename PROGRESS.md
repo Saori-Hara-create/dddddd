@@ -1,5 +1,13 @@
 # Tiến độ dự án
 
+## 07/12/2026 · Phase 4.3
+
+Đã đối chiếu policy, bổ sung kiểm tra trước upload và kiểm thử vòng đời token. Xem [báo cáo publisher](research/youtube/PUBLISHER_READINESS_REPORT.md).
+
+## 06/12/2026 · Phase 4.2
+
+Đã cấp quyền đọc, xác minh đúng kênh bằng Data API và kiểm tra refresh grant. Ngày 07/12 đã kiểm tra thành công ba báo cáo Analytics chỉ đọc và đối chiếu quota thực tế trên Cloud Console. Kết quả thực tế theo [báo cáo kết nối](research/youtube/LIVE_CONNECTION_REPORT.md).
+
 ## 06/12/2026 · Phase 4.1
 
 Đã xuất bản và kiểm tra trên trang kênh banner chỉ gồm biểu tượng và tên Mildly Ominous, theo yêu cầu giữ linh hoạt hướng nội dung. Đã tạo Mildly Ominous, xác minh handle và ID trong Studio, liên kết module local. Trạng thái từng thiết lập ở [báo cáo](channel/CHANNEL_SETUP_REPORT.md).

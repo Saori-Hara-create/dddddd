@@ -1,5 +1,7 @@
 # Kiểm toán khả năng · 06/12/2026
 
+Đối chiếu ngày 07/12/2026: audit không còn là điều kiện upload public/unlisted trong quota mặc định kể từ 02/11/2026. Nếu bỏ privacyStatus thì API có thể mặc định public. Issue Tracker yêu cầu đăng nhập khi tra công khai; hai trang chính thức dưới đây xác nhận độc lập. [Revision History](https://developers.google.com/youtube/data/revision_history) · [Quota and Compliance Audits](https://developers.google.com/youtube/data/guides/quota_and_compliance_audits) · [videos.insert](https://developers.google.com/youtube/v3/docs/videos/insert) · [Issue](https://issuetracker.google.com/issues/572863050)
+
 | Thành phần | Bằng chứng | Vai trò và giới hạn |
 |---|---|---|
 | Browser, computer-use và web research | Trình duyệt đã mở nội dung công khai trong đợt reference; công cụ điều khiển Windows khả dụng; lần này đọc tài liệu chính thức | Chủ dự án tự đăng nhập, CAPTCHA, điện thoại và 2FA. Chưa thử Studio đã đăng nhập. |

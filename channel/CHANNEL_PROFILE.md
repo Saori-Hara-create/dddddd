@@ -1,5 +1,7 @@
 # Hồ sơ kênh Mildly Ominous
 
+Phase 4.2 đã xác minh Channel ID bằng YouTube Data API và chạy thành công YouTube Analytics API chỉ đọc. Xem [trạng thái API](../research/youtube/LIVE_CONNECTION_REPORT.md).
+
 **Mildly Ominous · @MildlyOminous**. Channel ID `UC8AM-vFcgi7SMIQ_15Q2eMg`. [Trang kênh](https://www.youtube.com/@MildlyOminous) · [YouTube Studio](https://studio.youtube.com/channel/UC8AM-vFcgi7SMIQ_15Q2eMg). Hai tên bên dưới là đề xuất lịch sử.
 
 Chủ dự án giữ quyền sở hữu Google, YouTube và AdSense. Khán giả dự kiến là người nói tiếng Anh thích chuyện ngắn có cú ngoặt thị giác. Phân loại made for kids xét riêng từng tập và đối tượng chủ đích.

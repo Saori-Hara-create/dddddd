@@ -37,6 +37,9 @@ def upload(home, cfg, db, yt, media, manifest, make_media):
         snapshot = Path(temp) / "release.mp4"
         shutil.copyfile(media, snapshot)
         ep, digest, body, approval = prepare(snapshot, manifest)
+        status = body.get("status", {})
+        if status.get("privacyStatus") != "private" or "publishAt" in status:
+            raise ValueError("Upload requires explicit private visibility without a publication date")
         if approval not in cfg["approved_uploads"]:
             raise ValueError("Release fingerprint lacks owner approval")
         with db:

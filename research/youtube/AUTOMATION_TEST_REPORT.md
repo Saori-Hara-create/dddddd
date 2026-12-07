@@ -1,5 +1,9 @@
 # Kiểm thử · 06/12/2026
 
+Phase 4.3: 18/18 test offline đạt, chạy suite tools.youtube.test_management bằng Python trong venv có Google SDK. Các ca mới kiểm request thiếu private, grant hết hạn/thu hồi và lỗi tạm thời, sai tài khoản OAuth upload, mất kết nối rồi đổi episode cùng hash, giờ quá khứ/thiếu offset và thiếu phê duyệt slot. Xem [phạm vi kiểm thử](PUBLISHER_READINESS_REPORT.md).
+
+Phase 4.2 chạy lại 12 test local thành công sau sửa đường xác thực. Ngày 07/12, ba truy vấn Analytics thành công trên đúng kênh, cùng trả no_rows. Kiểm thử live chỉ bao gồm thao tác đọc và refresh. Kết quả live được theo dõi riêng trong [báo cáo kết nối](LIVE_CONNECTION_REPORT.md).
+
 Kiểm offline trên Windows với py.exe 3.14. Dữ liệu giả trong thư mục tạm. Môi trường Python riêng ở TEMP cài được các bản pin trực tiếp từ PyPI và pip check thành công. Lần thử ban đầu phát hiện xung đột google-auth/oauthlib, đã sửa pin và chạy lại. SDK tạo được request videos.insert và bốn dạng reports.query với AnonymousCredentials trong lúc socket.connect bị khóa. Đây là kiểm cú pháp SDK, không kiểm quyền hay tính hợp lệ ở máy chủ.
 
 | Thứ tự | Tình huống | Quan sát |

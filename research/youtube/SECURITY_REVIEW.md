@@ -1,5 +1,9 @@
 # Phạm vi bảo mật
 
+Phase 4.3 bổ sung kiểm tra private trước khi tạo bản ghi upload hoặc gửi request. CLI phân biệt invalid_grant và lỗi refresh tạm thời, không in phản hồi OAuth thô. Bài test sai tài khoản kiểm tra đúng đối tượng credential của lần consent upload, không ghi Vault nếu sai ID.
+
+Phase 4.2 đã thử git check-ignore với tên tệp client_secret, token và analytics_private. Đường OAuth đã sửa lỗi biến tên kho Windows che hàm tạo API service trước khi xác minh kênh. Đã lưu hai grant chỉ đọc theo profile trong Windows Credential Manager. Kiểm tra ngày 07/12 xác nhận không có grant upload hoặc schedule. Báo cáo Analytics chi tiết nằm ngoài Git.
+
 Một người dùng Windows, một Channel ID được chủ dự án cấu hình. File config, SQLite giao dịch, bản báo cáo và grant nằm ngoài Git. Vault chỉ cho cùng tài khoản Windows, không bảo vệ nếu chính tài khoản hoặc máy đã bị chiếm quyền. Đặt quyền thư mục private cho chủ tài khoản, tránh đồng bộ cloud và log debug HTTP. Callback chỉ bind loopback. Client JSON local phải đến từ chính Google Cloud, chỉ chấp nhận endpoint Google đã định.
 
 Registry dùng khóa duy nhất trên channel+episode và channel+SHA-256, đặt chỗ trước request. Mỗi upload sử dụng bản chụp byte đã duyệt, giữ khóa khi timeout dù Google đã nhận. Retry có giới hạn trong cùng resumable session, dừng để đối chiếu Studio nếu tiến trình chết hoặc kết quả mơ hồ. Nếu đã tạo video, đối chiếu ID, kênh, master và quyền riêng tư trước phục hồi local. Không tự khởi động upload thứ hai. Lịch giữ chỗ theo giao dịch SQLite, kiểm private/processing/slot và dùng ETag để giảm rủi ro ghi đè thay đổi đồng thời. Dừng khẩn chỉ ngăn ghi tiếp ở máy.

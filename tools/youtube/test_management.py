@@ -164,6 +164,92 @@ class ManagementTests(unittest.TestCase):
         self.assertEqual(tuple(self.db.execute("select video,state from uploads").fetchone()),
                          (self.vid,"verify_privacy"))
 
+    def test_invalid_request_visibility(self):
+        ep, digest, body, approval = metadata.prepare(self.clip, self.manifest)
+        for status in ({}, {"privacyStatus": "public"}, {"privacyStatus": "unlisted"},
+                       {"privacyStatus": "private", "publishAt": "2099-01-01T00:00:00Z"}):
+            with self.subTest(status=status), patch.object(
+                    publish, "prepare", return_value=(ep, digest, dict(body, status=status), approval)):
+                with self.assertRaisesRegex(ValueError, "explicit private"):
+                    self.upload()
+        self.yt.videos.return_value.insert.assert_not_called()
+        self.assertEqual(self.db.execute("SELECT count(*) FROM uploads").fetchone()[0], 0)
+
+    def test_uncertain_network_result_locks_content_under_another_episode(self):
+        self.req.resumable_uri = None
+        self.req.next_chunk.side_effect = ConnectionResetError()
+        with self.assertRaises(ConnectionResetError):
+            self.upload()
+        self.m["episode"] = "EPother"
+        self.save()
+        self.cfg["approved_uploads"].append(metadata.prepare(self.clip, self.manifest)[3])
+        self.config()
+        with self.assertRaises(sqlite3.IntegrityError):
+            self.upload()
+        self.assertEqual(self.yt.videos.return_value.insert.call_count, 1)
+
+    def test_past_or_offsetless_schedule(self):
+        for slot in ("2000-01-01T10:00:00+07:00", "2099-01-01T10:00:00"):
+            with self.subTest(slot=slot), self.assertRaises(ValueError):
+                publish.schedule(self.home, self.cfg, self.db, self.yt, self.vid, slot)
+        self.yt.videos.return_value.update.assert_not_called()
+
+    def test_schedule_without_approved_slot(self):
+        self.upload()
+        self.yt.videos.return_value.list.return_value.execute.return_value = {"items": [{
+            "snippet": {"channelId": self.id}, "status": {"privacyStatus": "private"},
+            "processingDetails": {"processingStatus": "succeeded"}}]}
+        slot = (datetime.now(timezone.utc) + timedelta(days=1)).isoformat()
+        with self.assertRaisesRegex(ValueError, "lacks approval"):
+            publish.schedule(self.home, self.cfg, self.db, self.yt, self.vid, slot)
+        self.yt.videos.return_value.update.assert_not_called()
+
+    def test_wrong_account_in_interactive_upload_grant(self):
+        try:
+            from google_auth_oauthlib.flow import InstalledAppFlow
+            from keyring.backends.Windows import WinVaultKeyring
+        except ImportError:
+            self.skipTest("Requires the project OAuth environment")
+        client = self.home / "desktop.json"
+        client.write_text(json.dumps({"installed": {
+            "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+            "token_uri": "https://oauth2.googleapis.com/token"}}), encoding="utf8")
+        scopes = [auth.BASE + scope for scope in auth.SCOPES["upload"]]
+        grant = Mock(granted_scopes=scopes)
+        self.yt.channels.return_value.list.return_value.execute.return_value = {"items": [{"id": "other"}]}
+        with patch.object(InstalledAppFlow, "from_client_config") as flow, \
+                patch.object(auth, "service", return_value=self.yt) as service, \
+                patch.object(WinVaultKeyring, "get_password", return_value=None), \
+                patch.object(WinVaultKeyring, "set_password") as store:
+            flow.return_value.run_local_server.return_value = grant
+            with self.assertRaisesRegex(ValueError, "channel does not match"):
+                auth.credentials("upload", self.id, interactive=True, client=client)
+            service.assert_called_once_with("youtube", grant)
+            store.assert_not_called()
+
+    def test_invalid_refresh_grant_requires_safe_reauthorization(self):
+        try:
+            from google.auth.exceptions import RefreshError
+            from google.oauth2.credentials import Credentials
+            from keyring.backends.Windows import WinVaultKeyring
+        except ImportError:
+            self.skipTest("Requires the project OAuth environment")
+        stored = {"scopes": [auth.BASE + scope for scope in auth.SCOPES["upload"]]}
+        with patch.object(WinVaultKeyring, "get_password", return_value=json.dumps(stored)), \
+                patch.object(WinVaultKeyring, "set_password") as store, \
+                patch.object(Credentials, "from_authorized_user_info") as load:
+            cred = load.return_value
+            cred.valid = False
+            for reason in ("expired", "revoked"):
+                cred.refresh.side_effect = RefreshError(reason, {"error": "invalid_grant"})
+                with self.subTest(reason=reason), self.assertRaisesRegex(
+                        auth.ReauthorizationRequired, "auth --profile upload"):
+                    auth.credentials("upload", self.id)
+            cred.refresh.side_effect = RefreshError("temporary", {"error": "temporarily_unavailable"})
+            with self.assertRaises(RefreshError):
+                auth.credentials("upload", self.id)
+            store.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

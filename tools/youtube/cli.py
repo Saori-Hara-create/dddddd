@@ -87,9 +87,11 @@ def main(args):
     if args.cmd == "schedule":
         with registry(home) as db:
             return {"scheduled": schedule(home, cfg, db, yt, args.video, args.at)}
-    channel = auth.verify(yt, cid)
+    channel = auth.verify(yt, cid, details=args.cmd == "channel-info")
     if args.cmd == "channel-info":
-        return {"channel": cid, "title": channel["snippet"]["title"]}
+        return {"channel": cid, "title": channel["snippet"]["title"],
+                "custom_url": channel["snippet"].get("customUrl"), "statistics": channel["statistics"],
+                "uploads_playlist": channel["contentDetails"]["relatedPlaylists"]["uploads"]}
     if args.cmd == "processing":
         item = inspect_video(yt, cid, args.video)
         return {"processing": item.get("processingDetails", {}).get("processingStatus"),
@@ -106,6 +108,9 @@ def main(args):
 if __name__ == "__main__":
     try:
         print(json.dumps(main(parser().parse_args()), ensure_ascii=True, indent=2))
+    except auth.ReauthorizationRequired as exc:
+        print(exc, file=sys.stderr)
+        sys.exit(1)
     except (ValueError, FileNotFoundError, KeyError, ImportError) as exc:
         # Upstream exceptions may contain signed URLs, tokens or private response bodies.
         print("Aborted: check inputs, dependencies, approval, identity and local status. Error class:",
