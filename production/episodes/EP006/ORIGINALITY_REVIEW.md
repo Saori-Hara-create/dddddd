@@ -1,0 +1,2 @@
+# Rà trước sản xuất
+S1 và S2 xác nhận hành vi mở lại tủ lạnh. S3/S4 có format POV quan sát người đói; chưa kiểm được punchline video từ metadata. Loại kết “food spawned”, chờ tiêu chuẩn chọn đồ ăn hạ xuống hoặc gọi pizza. Thêm quan hệ khách quen–nhân viên, dưa đục thẻ và phần thưởng tự lặp. REF-014 gợi thay một hành vi trong khung hình trở lại. EP001 dùng chờ tin nhắn, EP004 dùng sân khấu và công chúng, EP005 dùng máy kiểm ảnh. Nhân vật, nhãn thẻ, tủ và âm thanh dựng riêng. Tránh nhận diện chuỗi bán lẻ và bao bì có thật.

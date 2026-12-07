@@ -1,0 +1,2 @@
+# Fridge Regular
+Người mặc đồ ngủ ghé tủ lạnh nhiều đến mức quả dưa cuối cùng vận hành một chương trình khách hàng thân thiết. Một thẻ có bốn lỗ, thêm một lỗ nữa mở khóa đúng thứ người này thực sự muốn: một lần ngó nữa. Chọn góc máy từ trong tủ, màu kem, xanh dưa và cam san hô dạng tranh in quảng cáo tiệm ăn. Tương tác cửa là nhịp cắt; khuôn mặt khách nhìn vào ống kính là phản ứng. Ưu tiên hiểu được hành vi qua hình trước khi đọc thẻ. L3.

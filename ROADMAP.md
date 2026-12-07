@@ -25,3 +25,8 @@ Khảo sát [năm niche video dài](research/MARKET_RESEARCH.md) thuộc giai đ
 - [x] Nghiên cứu trực tiếp, chọn một pitch mỗi hướng A/B/C, dựng và rà bản local hướng A.
 - [ ] Chủ dự án xem EP004, đánh giá nhịp cuối, khả năng hiểu khi tắt âm và chất âm loa điện thoại.
 - [ ] Sau phê duyệt riêng, chọn thử B1, C1 hoặc thử upload Private. Giữ các hướng còn lại ở dạng ứng viên.
+
+## Phase 5.1 · Duyệt ba hướng độc lập
+- [x] Dựng và QA EP005 (horror comedy) và EP006 (relatable humor). EP004 là bản đối chứng.
+- [x] Hoàn thành [bảng so sánh biên tập](production/CONTENT_DIRECTION_COMPARISON.md) và cập nhật hai thư viện.
+- [ ] Chủ dự án xem ba bản và chọn hướng phát triển. Giữ ASSISTED, paused = true, daily_publish_limit = 0.

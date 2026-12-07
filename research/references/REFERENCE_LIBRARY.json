@@ -1072,6 +1072,34 @@
         "EP004"
       ],
       "source_media_used": false
+    },
+    {
+      "concept_id": "N-EP005",
+      "sources": [
+        "REF-025"
+      ],
+      "joke_record_ids": [
+        "R41"
+      ],
+      "stage": "rendered_local",
+      "episode_ids": [
+        "EP005"
+      ],
+      "source_media_used": false
+    },
+    {
+      "concept_id": "N-EP006",
+      "sources": [
+        "REF-014"
+      ],
+      "joke_record_ids": [
+        "R42"
+      ],
+      "stage": "rendered_local",
+      "episode_ids": [
+        "EP006"
+      ],
+      "source_media_used": false
     }
   ]
 }

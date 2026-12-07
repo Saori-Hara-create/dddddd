@@ -2795,6 +2795,128 @@
       ],
       "context": "Moth/light association; no source dialogue or media in export.",
       "rights_clearance": "Chỉ dùng cơ chế, không dùng media, trích dẫn hoặc IP."
+    },
+    {
+      "id": "R41",
+      "trend_id": "T-R41",
+      "label": "Ảnh giao hàng không nhận đúng đối tượng",
+      "platform": "Reddit",
+      "source_url": "https://www.reddit.com/r/FedEx/comments/1yapb6s/home_all_day_fingers_as_proof_of_attempted/",
+      "publication_date": "2026-12-02",
+      "published_at": "2026-12-02",
+      "observation_date": "2026-12-07",
+      "discovered_at": "2026-12-07",
+      "last_verified_at": "2026-12-07",
+      "metrics": {
+        "reddit_post_score_indexed": 41
+      },
+      "engagement_evidence": {
+        "reddit_post_score_indexed": 41
+      },
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "evidence": {
+            "reddit_post_score_indexed": 41
+          },
+          "verification": "Nội dung trang công khai, điểm từ chỉ mục."
+        }
+      ],
+      "verification_status": "public_text_and_indexed_score",
+      "trend_status": "unknown",
+      "humor_category": [
+        "Horror Comedy"
+      ],
+      "humor_categories": [
+        "Horror Comedy"
+      ],
+      "mechanisms": [
+        "frame shift",
+        "wrong target",
+        "deadpan"
+      ],
+      "context": "Ảnh giao hàng không nhận đúng đối tượng",
+      "originality_notes": "Ma cà rồng vẽ nanh lên bưu kiện. Máy xác minh sự sống của chiếc hộp.",
+      "use": "research_only",
+      "adaptation_level": "L3",
+      "related_episode_ids": [
+        "EP005"
+      ],
+      "related_original_ids": [
+        "N-EP005"
+      ],
+      "used_in_production": true,
+      "episode_uses": [
+        {
+          "episode_id": "EP005",
+          "level": "L3",
+          "role": "concept_inspiration",
+          "source_media_used": false
+        }
+      ],
+      "rights_clearance": "Chỉ dùng hành vi và cơ chế; không dùng media hoặc thoại nguồn.",
+      "expiry_or_review_date": null
+    },
+    {
+      "id": "R42",
+      "trend_id": "T-R42",
+      "label": "Mở lại tủ lạnh sau vài phút",
+      "platform": "Reddit",
+      "source_url": "https://www.reddit.com/r/YesOrNoAnswers/comments/1yavbsv/do_you_ever_open_the_fridge_find_nothing_you_want/",
+      "publication_date": "2026-12-02",
+      "published_at": "2026-12-02",
+      "observation_date": "2026-12-07",
+      "discovered_at": "2026-12-07",
+      "last_verified_at": "2026-12-07",
+      "metrics": {
+        "reddit_post_score_indexed": 28
+      },
+      "engagement_evidence": {
+        "reddit_post_score_indexed": 28
+      },
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "evidence": {
+            "reddit_post_score_indexed": 28
+          },
+          "verification": "Nội dung trang công khai, điểm từ chỉ mục."
+        }
+      ],
+      "verification_status": "public_text_and_indexed_score",
+      "trend_status": "evergreen",
+      "humor_category": [
+        "Relatable Humor"
+      ],
+      "humor_categories": [
+        "Relatable Humor"
+      ],
+      "mechanisms": [
+        "rule of three",
+        "literal reward",
+        "callback"
+      ],
+      "context": "Mở lại tủ lạnh sau vài phút",
+      "originality_notes": "Thói quen mở cửa trở thành năm lần ghé của khách quen. Phần thưởng là nhìn lại cùng một quả dưa.",
+      "use": "research_only",
+      "adaptation_level": "L3",
+      "related_episode_ids": [
+        "EP006"
+      ],
+      "related_original_ids": [
+        "N-EP006"
+      ],
+      "used_in_production": true,
+      "episode_uses": [
+        {
+          "episode_id": "EP006",
+          "level": "L3",
+          "role": "concept_inspiration",
+          "source_media_used": false
+        }
+      ],
+      "rights_clearance": "Chỉ dùng hành vi và cơ chế; không dùng media hoặc thoại nguồn.",
+      "expiry_or_review_date": null
     }
   ],
   "original_index": [
@@ -3152,6 +3274,24 @@
         "R40"
       ],
       "canonical_file": "../../production/episodes/EP004/SELECTED_CONCEPT.md",
+      "status": "rendered_local_pending_owner_review"
+    },
+    {
+      "id": "N-EP005",
+      "title": "Proof of Life",
+      "reference_ids": [
+        "R41"
+      ],
+      "canonical_file": "../../production/episodes/EP005/SELECTED_CONCEPT.md",
+      "status": "rendered_local_pending_owner_review"
+    },
+    {
+      "id": "N-EP006",
+      "title": "Fridge Regular",
+      "reference_ids": [
+        "R42"
+      ],
+      "canonical_file": "../../production/episodes/EP006/SELECTED_CONCEPT.md",
       "status": "rendered_local_pending_owner_review"
     }
   ],

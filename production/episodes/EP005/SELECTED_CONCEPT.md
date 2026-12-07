@@ -1,0 +1,2 @@
+# Proof of Life
+Một ca đêm ở cổng lâu đài. Máy giao hàng đòi ảnh người sống. Ngoài kính ngắm, bá tước ăn vận chỉnh tề; trong ảnh, chỉ còn hộp. Ông vẽ hai răng nanh lên hộp rồi thử lại. Máy chúc mừng hộp. Khoảnh khắc giữ chân để thử là lúc mặt hộp được đóng khung thay cho mặt người. Cách vẽ góc cạnh, ánh lam và đỏ sáp giúp một mẩu bìa ngộ nghĩnh nổi bật trong bối cảnh nghiêm trang. L3, ghép tín hiệu giao hàng và quy ước ma cà rồng vô ảnh.

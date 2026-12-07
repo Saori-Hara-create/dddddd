@@ -114,3 +114,6 @@ Chủ dự án đã chọn YouTube Shorts giải trí tiếng Anh, faceless, d�
 
 ## 07/12/2026 · Phase 5
 Đã dựng và rà nội bộ EP004, *My First Standing Ovation*, 18 giây, 1080 × 1920, 24 fps, 0 VNĐ bổ sung. Có 15 pitch, ba hướng thử và một MP4 local. Đã sửa khoảng cách đàn bướm với biển EXIT và rút 1 giây cuối sau lần rà đầu. Chờ chủ dự án xem hình và nghe âm thực tế. [Bản dựng](exports/EP004_final.mp4) · [QA và giới hạn](production/episodes/EP004/QA_REPORT.md)
+
+## 07/12/2026 · Phase 5.1
+Đã hoàn thành hai master local: [EP005 · Proof of Life](exports/EP005_final.mp4) và [EP006 · Fridge Regular](exports/EP006_final.mp4). Đã đối chiếu B1/C1 với 5 phương án mới mỗi hướng, sửa hình/âm sau lần rà đầu và liên kết R41/R42 với các tập. Chủ dự án xem [so sánh ba hướng](production/CONTENT_DIRECTION_COMPARISON.md) trước khi chọn bước tiếp. Chi phí bổ sung 0 VNĐ.
